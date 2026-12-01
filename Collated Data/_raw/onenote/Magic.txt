@@ -1,0 +1,74 @@
+About
+Monday, May 20, 2024
+
+9:16 PM
+
+To be precise, magic in this usage is the usage of mana as terms have described. This section will go into more details about it.
+Mana
+In this world, everything is governed and made of mana. Paralleling it into our world, mana is basically energy, and with E = mc^2, this also means mana makes up creatures and so on, although the equation in this case would be different, with the constant C^2 having a significantly less value Mana can be split into 2 groups:
+• Physical • Magical Physical mana are those with concrete forms such as rocks, trees animals etc. While magical mana are more akin to air or something more abstract like aura and energy (including things like heat, force, electric etc). Besides the visibility and capacity for life, the other main difference between the two is that magical mana is much easier to mold compared to physical as they are not governed by any rules yet. The physical mana can also be split further into 2 different groups • Organic • Inorganic Their difference should be well known, so for the magical effects, organic mana is much easier to manipulate than inorganic. Although mana regardless of form can be manipulated, the degree of energy and effort required is much more difficult the more solid something is.
+Manipulation
+Magic is then defined to be the act of manipulating mana, generally on the magical side rather than the physical side. Mana in itself is dormant and can be given 'instructions' which alters their properties. With this it is able to take other forms like the elements or take on properties like hardening or healing. More than 1 instruction can be given to mana but as more are added, the less stable it becomes and thus the application must be done quickly while being clear and precise. Organic matter naturally produce magical mana which they have a keen connection to. This is what sentient creatures use to do 'magic'. The degree of accuracy and amount of instructions they are able to do are much higher for the mana they themselves generate compared to outside sources
+Magic Users
+Magical mana is normally used when without thinking by organic creatures, generally used to regulate heat, allow movement, heal wounds etc. Though the amount used is minimal in this context and leaves a lot of untapped potential usage Mana can also be used more actively in combat. Warriors can used it in a limited way generally to increase their physical capabilities and quicken natural healing Magic users on the other hand must train to feel and give instructions to separate portions of their magical mana and be able to separate their mana from their bodies. This let's them create fire outside their body safely. Magic is invisible so it’s difficult to have an intuitive feel for its usage, so the tried and true method of its manipulation is through the use of incantations. Through words, the user is able to place instructions into their mana without feeling it. Of course this isnt that easy as there is still a feel and intuition for it, but learning this is significantly much easier than getting the feel for directly manipulating magic.
+
+Magic Page 1
+
+Notes
+Sunday, May 19, 2024
+
+10:31 PM
+
+Magic fundamentals
+
+Advanced Magic Concepts
+
+Spatial calculations
+Magical mana is inherently invisible to the naked eye and thus, when separating one's mana from the body, it becomes more difficult to keep track of. One can still feel and instruct the mana, but the farther it's separated, the weaker the connection gets. Thus it is important for a magic user to also have good spatial awareness as well as have a solid foundation in math for computing the location when feeling the mana becomes faint. Since especially mana is invisible, beginners will have trouble getting a good grasp of spatial awareness and must learn the theories and maths to supplement this until they get a better handle of keeping track of mana
+
+Source Code Since magic is simply mana with commands commanding mana to command surrounding mana is a more efficient way of sending commands
+Coordinate Magic Able to create magic at locations far from the user Requires intense imagery and mathematical precision If attempting without seeing mana
+
+Physics, structure and integrity
+When creating physical objects, magical mana is compressed a lot and can only form a small amount of physical mana. To supplement this, magic users must then increase the space inside and expand the surface area while retaining the total volume. This the inner structures of the formed must then be structurally stable enough to not easily cave in with little power This the importance of learning proper physics in regards to distributing force in a way that force is spread and minimized to increase its durability
+Chemistry and material science
+The are numerous properties that must be considered when instructing mana, thus when creating physical mana, it is then a necessity to know the objects internal structure and properties Creating fire is also a gradual process, thus for a more explosive and immediate effect, it is suggested to prepare mana to take on combustible property so the user only needs a small fire to create large amount of fire quickly
+Biology and poisons
+Healing magic at its simplest only improves the body's natural healing process. This will works well with minor wounds but does not help with larger wounds or amputations To deal with more internal wounds, more complex healing is needed, depending if an organ needs treating or veins or bones etc as each one is composed of different kinds of tissues Also with treating poisons and diseases, the user must be knowledgeable with the proper cure to create with their mana. But with the large amount of these, it becomes impractical to memorize and instead users are trained to use a book containing different cures, and the most common cures are the only ones memorized
+Vectors and forces
+Magic is always at a state of rest relative to the users movement. Users must then learn to apply instructions for move the magic so they don't simply sit idle by the user. Speed, acceleration, tension, heat, and so on are things a magic user must be able to manipulate to effectively make use of magic in various situations.
+
+Wild Magic Making use of surrounding mana to either cast magic Or replenish one's own mana
+Magic Sense Making use of mana to spread in an area and transmit Signals in contact with other mana. Essentially sensing With mana
+Override Using mana to overwrite/intercept/corrupt commands To existing magic
+Special magic cases
+Dark and light magic So far, the magic discussed is with magical to physical, this is because while vice versa is possible, it is much more difficult and in some places is considered taboo. These kind of magic can be separated into two kinds, called dark and light magic Dark magic is the process in which the user makes use of their own body to create mana. This generally involves converting their blood (easiest to convert and replenish) into magic. While the magic produced is significant, too much usage can also lead to long term damage or even death Light magic on the other hand is when outside physical mana is turned into magical mana. This process is much more slower and less efficient than dark magic but does not pose any risk for the user. This is most effective with organic creatures and best with those of similar mana from the user (aka same species, blood etc)
+Natural mana The air and surroundings also contains mana which can be used by anyone. If course the challenge is with being able to use it. As creatures only have connection with the mana they produce, to make use of natural mana means to first absorb it into their body to create a connection. This method gives the user access to a potentially unlimited amount of mana, but at the same time, the time it takes to absorb and connect with natural mana is long and is much less efficient compared to using one's own mana. Additionally, this method burdens the physical body, which when overused may cause long term damage
+
+Mutation magic
+In a similar vein to dark and light magic, this magic aims to convert physical to physical, changing its characteristics, shape, volume and so on with magic. This is a dangerous process as lack of knowledge with what youre doing may easily lead to complications with the body and eventually death. There are 2 general pathways into delving into this kind of magic, the first is learning to mutate and reversing the mutation. This enables the user to take on powerful forms without fear for any long term effects for as soon as the user is done, they can quickly reverse the magic to normal The 2nd path is with smaller and controlled mutations. These are less flashier and needs to be built over a long period of time as well as having enough knowledge for the user to know what they are doing. The benefits this can give in the short term is negligible but in the long term, the user is able to manipulate their body structure, internal organs, genetics and so on.
+
+Magic Page 2
+
+Limitations
+Tuesday, April 15, 2025 8:45 PM
+Rough estimates Max efficiency (both affinities matching spell, pure solid
+Magic Page 3
+
+Culture and Magic
+Sunday, 25 May 2025 7:41 PM
+There are many possible approaches to magic, and these approaches can have many factors, including use case, proficiency, and culture to name a few. For now how each location works with magic differs greatly but unexplored while the culture itself isnt as fleshed out.
+For now, listing some ways/approaches to using magic in this world
+Verbal incantations - With chants, the user can direct different properties and coordinates to their output. While very adaptable and open to customizability, this also requires the user to be able to visualize or be aware of how their magic is being made to do, besides this, the more complex the magic, the longer the cast time, and for beginners, they\ll need to memorize whole chants while they dont know how to form their own magic yet.
+Silent incantations - A more advanced version of verbal incantation. When the user has gotten used to the feeling of how to mold their magic, they can skip the chanting entirely, but this assumes they got the feeling down precisely else without guidance from the chant, their output may be different from what they expect. Also, depending on ones proficiency, this may actually take longer (or shorter) compared to verbal chanting, so this style is generally reserved for spells one is very familliar with.
+Mana circuits/ magic circuits - A pretraced path for magic to follow, so by simply applying mana into the system, a preset effect can be achieved, depending on how the circuit is prepared. This makes using highly complex spells doable even for beginners, and a good usa case for combat to let the user fire spells without the need for incantations. The only drawback is its lack of flexibility, since to alter its output means needing to redraw the circuit, same with its output, depending on the material, the output it can produce is bottlenecked by the quality and durability of the circuit. - These can be engraved onto a lot of things, ones skin, weapons, scrolls, etc.
+Catalysts - A less complex form of mana circuits, instead of a preset commands for the mana passing through to create a certain output, catalysts generally function to alter a mana\s properties. Such as making mana into fire/water/light/etc. - Generally these are used with magic circuits to create a preset output with even more enhanced property. (Like making a fireball spell with catalyst with circuit has better output than a general circuit)
+Environmental - As mana can be given commands, when exposed to environmental mana, it normally affects it via what property it has, but certain commands can be given such that environmental mana is affected and act on commands issued by the mana. This type is very rare as the general potency of such magic rapidly depletes as environmental mana affects other environmental mana
+Magic Page 4
+
+Mana vs Energy
+Saturday, August 8, 2026 7:01 PM
+While they may seem the same in theory, how they function can be very different. Though it is important to note that both are made of, produced, created, etc. by the same processes and thus can easily be mistaken for one or the other. The clearest way to differentiate the two is by the prevalence of a particular 'property'. One way to see this is imagining them to be like water and Ice. Both made of H2O, yet the states are different. In these 2s case, the difference is temperature. If the difference is 'property', it is the trend that Energy is far more robust. Being more capable of being used to enhance surfaces, mainly used to 'coat' the user or their weapons, enhancing their durability. On the other hand mana is more fluid, more able to take on various properties that magic may need them to. Thus making magic users be able to use differing magic far more effectively than a fighter to use differing fighting styles.
+Magic Page 5
+
+
