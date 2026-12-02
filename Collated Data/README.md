@@ -14,7 +14,7 @@ The single source of truth for the Mythos world, built from all the scattered no
 canon/
   overview.md, timeline.md
   cosmology/   creation-and-collisions, tailed-beasts
-  geography/   continent (layout + renamed places), nations, outer-lands
+  geography/   world-map (the whole world), continent (layout + renamed places), nations, outer-lands
   magic/       mana-and-energy, casting, mystic-gems, tattras, singeun
   combat/      styles, marks, mastery-and-mana-tree
   factions/    order-of-light (incl. Guardians, Seraphim), cults (Dark + Light),
@@ -25,6 +25,7 @@ canon/
   creatures/   bestiary, chimeras
 stories/
   adav-story.md   lore digest of the Adav novel, with its internal inconsistencies
+maps/             map images (world-map.webp, from World Anvil)
 _extract/         per-chapter fact lists from the novel (working files)
 _raw/             plain-text copies of the source PDFs, never edited
 sources.md        what each source is and how it was processed

@@ -19,6 +19,7 @@ People who have proven themselves so far in a field that they **bear a mark** [O
   - **a feat that no one but the Marked could achieve**.
 - **Power.** The Marked are "far above normal humans" [Adav ch6]. Army Tier 1 is "comparable to the marked" [Adav ch13]. An unchained Marked can "turn a war into a one-sided slaughter" [notes].
 - Modern generals have matched such feats without being marked [Adav ch34].
+- **A mark specializes.** It optimizes the bearer's energy for their style or element, so they do what they already do, but better. For a multi-style fighter whose energy must stay neutral, a mark would be a **handicap**. That's why **Maya** reaches Marked-level strength without ever being marked [author, 2026-12-01].
 
 ## By weapon
 

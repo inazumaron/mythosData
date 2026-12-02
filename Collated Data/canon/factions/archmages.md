@@ -26,6 +26,15 @@
 
   Whether this "10 Mages" list *is* the Archmages is implied rather than stated.
 
+## The Head Archmage [Resolved K4]
+
+- **Who he is.** The **grandson of one of Adam's elf companions**. Elves are long-lived, so their sparse descendants still exist on the continent.
+- **His role.** **Head of the Archmages**, who **largely decides the Marked system**: which feats earn a mark.
+- **His profile.** A legendary figure, yet **almost unknown** to the public.
+- **Where he lives.** **In a cell in the northern prison, by choice.**
+- **Name: Qip, "the Ancient"**. He's **one-quarter elf**, and to the other inmates he's just one of the prison's gang leaders [WA; Resolved K5].
+- **He can use magic inside Cherry's anti-magic field.** He understands magic more deeply than anyone, including how her power works, so he can work around it [Resolved K5].
+
 ## Known Archmages
 
 - **Michael Light**, leader of the Order of Light. Became an Archmage at 27, in **872** [WA].

@@ -35,6 +35,20 @@ Ages are given in **865**. The Adav story takes precedence [Resolved G3]. Chapte
     - **Thunder step** covers the distance, and **energy absorption** lets him keep it up **without limit**.
   - By the Light Cult saga he's **helping Arthur's cause**, kept somewhere nearby in case his strength is needed. Arthur passed the scroll to **Izzy**, Sophie's secret guard, and during Sophie's rescue Izzy summons him to deal with the soldiers [ON:Plot; Resolved I3].
   - Raka calls him "probably the strongest he's known" [ON:Plot].
+- **His peak**: a few years after 866 he's regarded as **the strongest**. The mark gives him effectively unlimited energy, and the rest comes as his mastery catches up [author, 2026-12-01]. His strength is **a blend of Ashan and Taegun** [author, 2026-12-01]:
+  - **From Ashan**: speed, mobility and lightning style.
+  - **From Taegun**: **endless energy**. Unlike Taegun's, his comes from absorption, which lets him keep **mana sense on permanently**.
+- **In the Trio's era (880s) he is the strongest living fighter** [author, 2026-12-01]:
+  - the fastest man alive;
+  - huge power output through thunder lock;
+  - he can't run out of energy;
+  - he can't be ambushed;
+  - even without all that, he's a master swordsman.
+  
+  **Unless he chooses to take a hit, he can't be hit.**
+- **Role in the Trio's story** [author plan, 2026-12-01]: a **recurring side character**, not a lead.
+  - He appears at **Sophie's rescue** from the Light Cult and takes on most of their numbers.
+  - Afterwards he and **Arthur** leave **to explore beyond the continent**, where the monsters far outmatch ordinary humans, and where he might finally find a challenge.
 - **Planned ending** [notes]:
   - Adav comes to question why Ashan left, and learns that his leaving prolonged the war and let Taegun rise.
   - Having stepped into Ashan's shoes and walked over many deaths, Adav **leaves the army**, but unlike his father he won't disappear. When a threat like Taegun appears, he'll help, as "a Marked that is unchained".
@@ -105,6 +119,7 @@ Adav's age. **Purple/violet hair**. ESTP, 7w8 [notes].
   - "Everything is stolen from you." She considers herself untalented, and wants to beat talented people [Adav ch19].
   - She lost someone, and one sword came from that person [Adav ch14].
   - After the war she went far west to **Montefuera** [Adav ch43]. Nominated to become a commander [Adav ch43].
+- **Marked-level, but never Marked** [author, 2026-12-01]. She grows as strong as a Marked, but a mark would **weaken** her. A mark optimizes a person's energy for one style or element. Maya is a jack of all styles, so her energy has to stay **neutral**.
 
 ### Tara
 
@@ -131,7 +146,7 @@ A lightning user from Tejendra's dojo. His hair is a violet-red mix, growing red
   - Killed by Taegun (866) [Adav ch31–36; Resolved D].
 - **Neerav**: Garjan's second-in-command and commander. Water style, Flow [Adav].
 - **Shikha**: orange-red hair, fire and beast style, Tier 3, a commander in Garjan's elite squad. She watched over Adav in the mountains [Adav].
-- **Bahu**: an earth-style member of Garjan's elite squad [Adav ch38].
+- **Bahu**: an earth-style member of Garjan's elite squad, with huge strength and durability but essentially one trick [Adav ch38; author, 2026-12-01]. **Died fighting Taegun** in ch39–40, which is how Taegun came to wield his sword [author, 2026-12-01].
 - **Rian**: barely Tier 5, a clever captain who rose to commander of about 1,000 [Adav].
 
 ### Minor

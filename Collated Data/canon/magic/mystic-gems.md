@@ -17,6 +17,10 @@
 | **Indigo** | Force, weight, gravity | Absorbs gravitational energy and makes things weightless | **Hanging Gardens** | The islands float free |
 | **Violet** | Space, position, coordinates | Gathers energy steadily; releases it in bursts that warp space (portals, warp gates) | **Reverse Gravity** | Partly active stones teleport whatever comes near |
 
+## Danger of green gems [author, 2026-12-02]
+
+Green gems warp time around them **without being touched**. Unprepared visitors can be aged to death, or pushed back years. How strong the effect is depends on the creature's natural lifespan: humans shift about 1–10 years. Crossing the Eternal Warzone safely needs someone who can **see mana flow**.
+
 ## Known gems in the story
 
 - **Ashan's pendant** is a crude **yellow** gem shaped like a lightning bolt. He wore it for luck, and made one for each family member. It **stores energy**: Adav draws Ashan's stored energy from it to perform the lightning strike [Adav ch9, ch42; Resolved F9].

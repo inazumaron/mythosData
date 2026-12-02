@@ -463,3 +463,173 @@ Same person (the assistant later running a gang as an inside man?), or should on
 - **Shou joins Mobile Corps II** (Hiro's mercenaries and ex-criminals). That's an odd fit for a soldier, who'd suit Ren's group better, and the oddness is part of the arc.
 - Meanwhile **Gray explores a newly found labyrinth with the Crimson Rose**, and learns to fight properly.
 - This replaces the WA "Trio training arc" (881).
+
+---
+
+## J. Follow-ups (2026-12-01)
+
+**✅ J1. When does Arthur leave the continent?**
+- New plan: Arthur leaves **with Adav, after Sophie's rescue** (Light Cult saga, ~883–884).
+- [WA]: Sophie's last letter from him, when she was 10 (~**874**), already said he was going "beyond the continent".
+- [Resolved H8]: he left after the "white cult incident".
+
+Options:
+- (a) The 874 letter is retired.
+- (b) He went beyond the continent once in the 870s, came back, was exiled, and leaves again with Adav.
+- (c) The "white cult incident" *is* the Light Cult saga, and the WA letter only means he was travelling the continent.
+
+Which?
+
+### Resolved (J)
+
+**J1. Option (c).** Arthur's ~874 letter meant **travelling the continent**. His only trip **beyond** it is the one with Adav, after Sophie's rescue. Leaving the continent is normally **a one-way trip**: it usually ends in death, or takes a very long time.
+
+**World scale** (author's eyeball estimate):
+- The **whole world** is about **twice Earth's size**.
+- **The continent** is roughly **Australia- to Africa-sized**.
+
+---
+
+## K. Follow-ups (2026-12-01)
+
+**✅ K1. Is Yggdrasil's god Luminism's god?** The god inside Yggdrasil is "the embodiment of light and order", which is almost word for word Luminism's "god of light and order". The creation myth also has light and dark each gaining a **will**. Is the Yggdrasil god:
+- the god the Order of Light worships;
+- the will of light from the creation myth;
+- both;
+- or something separate?
+
+And if light's will lives in Alfheim, does darkness's will have a counterpart somewhere, perhaps the Isle of Darkness?
+
+**✅ K2. Adam's twin companions.** You said Adam "may have a pair of twins as companions" by the Mirror. Are these the elf siblings **En Ka and En Tsi** from the Giant Forest [WA]? (They're siblings in WA, so twins would fit.)
+
+### Resolved (K)
+
+**K1. Yes: the God of Light and Order lives in Yggdrasil and is Luminism's god.**
+- Adam met it and survived (how is unknown). **Excalibur was born** when his ordinary sword absorbed its light essence.
+- Adam's stories, plus Yggdrasil being faintly visible from the continent, grew into **Luminism**.
+- A **God of Darkness and Chaos** exists on the opposite side of the world.
+- **Neither god is good or evil.**
+  - Light and Order is control, restriction, permanence, supervision, protection and eternity, in excess.
+  - Darkness and Chaos is destruction, anarchy, freedom, change, volatility, death and decay.
+  - In small doses, both are part of what makes humans human.
+
+**K2. Probably**: Adam's twin companions at the Mirror are the elf siblings **En Ka and En Tsi**.
+
+**✅ K3. Follow-ups:**
+- (a) Is **Clarent** born the same way, from Adam's encounter with the **God of Darkness and Chaos**? That would mean Adam went to *both* sides.
+- (b) Are the 885 voyage's **Isle of Light** and **Isle of Darkness** the two gods' domains (Alfheim/Yggdrasil and its opposite), or separate places on the way?
+
+**K3 answers:**
+- (a) **Yes.** Clarent was born from Adam's encounter with the God of Darkness and Chaos.
+- **Adam's return.** He was the first human to travel the world and survive. He came back greatly changed, with many varied companions, looking almost like a god. With the **Nine-Tails' unlimited energy** he raised the **Ice Tower** as a show of power and brought **temporary peace** to warring humanity.
+- **Collisions.** The gods can't tolerate each other, so they periodically clash, turning the world into a monster battlefield and destroying everything between them. Adam "convinced" both gods to clash on the far side of the world.
+- (b) **The 885 voyage** sails to stop the coming clash, or to convince the gods to hold it elsewhere. (This implies the Isles of Light and Darkness are the gods' domains or lead to them. Confirm when it matters.)
+
+**✅ K4. Follow-ups:**
+- (a) **The Nine-Tails and Adam.** It sleeps beneath the continent, yet Adam drew on its unlimited energy for the Ice Tower. Did he wake it, bargain with it, or tap it through its avatars or the leylines? Is that why the tower is *slowly melting*: the energy was finite, or the deal is ending?
+- (b) **Adam's companions.** "A lot of companions of a lot of variety" came back with him: elves, possibly beings from Olympus, others. Did any stay on the continent, with descendants or lasting institutions?
+
+**K4 answers:**
+- **Correction to the 885 crews.**
+  - **Lucius and Clarent** go to the **Isle of Light**: Clarent's dark aura wards off the white mind-fog and the heavy mana.
+  - **Shou with Excalibur**, the **Trio**, **Rose** and others (undecided) go to the **Isle of Darkness**: Excalibur's purifying aura counters the thin mana and the black, body-corroding fog.
+  - The other crew members are undecided, and the WA crew lists are superseded.
+- **The Nine-Tails** wasn't native to the continent. Adam rode it and borrowed its energy, then brought it here to sleep underground for its safety. Its presence deters creatures, and its **nine tails became the foundation of the leylines**, on which the **9 (10) major locations** were founded.
+- **Adam's companions.**
+  - Elves, who live very long by the nature of the Light isle, left sparse descendants. One's **grandson is the Head Archmage**: he decides the Marked system, is legendary yet unknown, and lives **in a cell in the northern prison by choice**.
+  - The others, possibly a horse/dragon creature and a dwarf, left little and went home. The elves eventually went home too.
+
+**✅ K5. Follow-ups:**
+- (a) **Is the Head Archmage "Qip the Ancient"?** The WA prison article lists a gang leader called **Qip, the ancient**, a natural fit for an elf-blooded man living in a cell by choice.
+- (b) **Which are the 9 (10) major locations?** The WA "Human Capital" article also says the land divides into "primarily **9** different locations". Is the 10th the center, Hydoros, over the Nine-Tails' body? And which regions in the direction table count among the nine?
+- (c) **Wood elves vs Light-isle elves.** Adam's elf companions (En Ka and En Tsi) were **wood elves** from the Giant Forest, but the long lifespans come from the **Light isle**. Are the wood elves an offshoot of the high elves of Alfheim, with their long lives coming from that heritage?
+
+**K5 answers:**
+- (a) **Yes.** Qip the Ancient is the Head Archmage, a quarter elf. He's the only one who can use magic inside Cherry's anti-magic field, because he understands her power well enough to work around it.
+- (b) **9 locations, plus 1.** Nine major locations sit on the Nine-Tails' leylines, each with an avatar. The 10th is the **Brazil-based** civilization at the base of the mountains that hide **Higashiro** (Japanese basis, with an avatar). The Brazil-based place has no avatar, but is major anyway.
+- (c) **Wood elves** are of the Giant Forest and **high elves** of Alfheim. Both names are still being considered.
+
+**✅ K6. Which regions hold the other eight avatars?** The OneNote table has more positions than nine:
+- the cardinal ring: Hydoros (center), Norwegian North, Linginam, Chakravira, Montefuera;
+- the outer ring: Norse N, NE, Takht, Taphae, the ancient southern forest, Higashiro, the Mexican W, the Canadian NW.
+
+One reading is **Hydoros plus the eight outer-ring positions** (with Higashiro as the SW one), but then the cardinal nations (Linginam, Chakravira, Montefuera, the Norwegian North) have no avatar. The table also carries a note, "Fleshed out places switch to directional, not the adjacent kingdoms". No rush on this; it can wait until the story needs it.
+
+**K6 answer.** The nine avatars are in **Hydoros** (center) and the **eight outer-ring regions** (N, NE, E Takht, SE Taphae, S, SW Higashiro, W, NW). The inner cardinal nations (Norwegian North, Linginam, Chakravira, Montefuera) and the Brazil-based SW are major places **without** avatars. The continent has more than 10 major places; "9 (10)" was an early figure.
+
+**✅ K7. Where do the inner nations' specialties come from?** OneNote says each avatar's craft became its region's specialty. But **Linginam (Ugnawin)**, **Chakravira (Tattras)**, **Montefuera (Cinería)** and the **Norwegian North (chimeras)** have strong specialties and no avatar. Options:
+- they developed them on their own;
+- they learned them from a neighboring avatar region (for example, Chakravira's gem craft from Taphae's catalyst crystals, or the North's biology from the Norse N);
+- or some specialties actually belong to the outer regions and need moving.
+
+This affects H3 (who has which specialty). It's fine to leave until the story visits these places.
+
+**K7 answer.** A mix of options 1 and 2. The inner nations developed their specialties **themselves**, but each was **influenced by a neighboring avatar region**, so an outer region's specialty should share an origin with a nearby inner nation's. This is a working rule for filling in the undecided outer specialties (H3).
+
+*Suggested pairings (not decided; from adjacency and the older OneNote "fragments" list):*
+| Inner nation (specialty) | Possible avatar neighbor | Shared root |
+|---|---|---|
+| Chakravira (Tattras: gems that convert energy) | SE **Taphae** (Singeun: catalyst crystals) | Crystal craft: one grows, one converts |
+| Linginam (Ugnawin: magic fields with the land) | S **ancient forest civilization** (old note: "spiritual / contractual with elements") | Bonding with the environment |
+| Montefuera (Cinería: dance as spell, Siglares seals) | W **Mexican-basis** region (folklórico dance; old note: "precise dance as magic/martial arts") | Movement as magic |
+| Norwegian North (chimeras, creature creation) | NE **Russian-basis** region (grafting: "mutation with origin") | Reshaping living bodies |
+
+---
+
+## L. Eternal Warzone and collisions (2026-12-02)
+
+**Recorded:**
+- Collisions bend the laws of the land (stasis against decay, light against dark), with the **embodiments of Space and Time** also acting. They leave the land lifeless and the world is recreated; very few survive, even near Alfheim.
+- Green gems warp time without contact, shifting humans about 1–10 years. Mana-sight is needed: **Sophie** (her crew crosses the Warzone) and **Green** (the other crew).
+- **Dwarves** live underground in the Warzone, with other competitors there (TBD).
+- **Dragon slayers** are a power-granting title.
+- The fused-sword forms are low priority.
+
+**✅ L1. Who are the embodiments of Space and Time?** Are they gods like Light and Chaos? Are they tied to the **violet** (space) and **green** (time) Mystic Gems? Or to tailed beasts?
+
+**✅ L2. Which dragon makes a dragon slayer?** The Warzone's **dragonkin** (a native race), or a **true dragon**? True dragons haven't been seen near the continent since the first collision [ON:General]. Is the title also tied to **Gram, "the dragon slayer"** (Clarent + violet)?
+
+**✅ L3. Where is the Warzone?** It lies on the **Isle of Darkness** crew's route (implied). Is it on the far side, near the God of Darkness and Chaos? That would pair it with Alfheim near the Light god: frozen time on one side, racing time on the other.
+
+**L answers:**
+- **L1.**
+  - **Space** is the **gods of Olympus**: the embodiments of phenomena, such as Zeus for the sky and lightning, Poseidon for the seas and Apollo for the sun. There's no Hades.
+  - **Time** is a mountain-sized **Dragon** asleep beneath the waters of the Reverse Mountains. Its waking marks the end of Time and a collision, the cycle that ends and restarts the world. It isn't sentient or reasonable; it's a symbolic messenger.
+  - The Olympians and the Dragon reflect the **polytheistic** and **cyclical** faiths (recorded as Terraism and Solarity).
+- **L2.** There are **four dominant races**, one per diagonal: **dragons** (SE, Reverse Mountains), **giants** (NW, Olympus), **demons** (NE, the Abyss), **fairies** (SW, Yggdrasil; not just tiny winged people). **Niflheim**, east of Olympus, holds giants and demons. A Reverse-Mountain dragon is comparable to a Marked. The legendary-sword forms (Gram) are to be ignored for now.
+- **L3.** The **Eternal Warzone** lies north of the Reverse Mountains, south of the **black fog / River Styx**. The Styx ring mirrors the Mirror; inside it is **Tartarus**, and at the center **the Abyss**.
+- The **World Anvil world map** is saved in `maps/world-map.webp` and described in `canon/geography/world-map.md`: the yin-yang **Light isle** (west) and **Dark isle** (east), with humanity's continent between them.
+
+## M. From the world map (2026-12-02)
+
+**✅ M1. Reverse Mountains = Peaks of Reverse Gravity?** OneNote puts the **Four-Tails** and the **violet (space) gems** in "Reverse Gravity". The canon now treats it as the same place as the Reverse Mountains (dragons, the Dragon of Time). Correct?
+
+**✅ M2. Fairies and high elves.** Alfheim's people were noted as "high elves" (names temporary), and the SW dominant race is the **fairies**. Same beings under two names, or two peoples sharing the land?
+
+**✅ M3. Tartarus and the Forest of Death.** The Two-Tails roams the "Forest of Death" [ON]. An older WA note put it in a "dead forest in Tartarus". Now that Tartarus is the Dark isle's inner land, is the Forest of Death part of Tartarus?
+
+**✅ M4. Unlabelled map features.** Please confirm or name them:
+- the joined island pair in the center (the continent plus the Eternal Desert?);
+- the floating rocks (the Hanging Gardens?);
+- the mountainous island at the top center (Niflheim?);
+- the **whirlpool** right of center;
+- the **star or flower shape** at the bottom center.
+
+**M answers:**
+- **M1.** The Reverse Mountains **are** Reverse Gravity: space is warped by abundant violet gems. They sit at the tip of the Dark isle's arm, mirroring **Olympus** at the tip of the Light isle's arm (beyond the Giant Forest).
+- **M2. Undecided.** The elves may become a variety of fairy, or "fairies" may be renamed **angels** to mirror demons. The four-race scheme (dragons, giants, demons, fairies, each with their kings) comes from the *Fablehaven* series.
+- **M3.** The Forest of Death is **merged into Tartarus**, the only land inside the black fog, mirroring Alfheim.
+- **M4.** Confirmed:
+  - the center pair is the continent plus the Eternal Desert;
+  - the floating rocks are the Hanging Gardens;
+  - the whirlpool is **Atlantis** (a symbol, since it's undersea);
+  - the six-pointed star is **Danu Talis**, a huge living plant creature with classic small fairies on its surface, ruled by **Titania and Oberon**, plus smaller dragons.
+  - (The top-center island is still assumed to be Niflheim.)
+
+## N. Naming (2026-12-02)
+
+**✅ N1. Angels.** The SW dominant race is now **angels**, mirroring the demons, instead of "fairies". Fairy cores become **angel cores**. The small, "classic" **fairies of Danu Talis** (Titania and Oberon) stay fairies, as a separate, lesser people. Whether the high elves are a kind of angel is still open.
+
+**✅ N2. Danu Talis's name.** "Danu Talis" as a combined name comes from Michael Scott's *Nicholas Flamel* novels, and Titania and Oberon from Shakespeare (Oberon from an older French romance). **"Danu"** itself is genuine Irish myth: the mother goddess of the **Tuatha Dé Danann**, the "people of Danu", later folklore's fairy folk (aos sí). Folklore alternatives for the island, if wanted: **Hy-Brasil** (a phantom island west of Ireland, seen once every seven years), **Tír na nÓg** (the land of youth) or **Mag Mell** (the plain of delight). Titania and Oberon are public domain and fine to keep.
+
+**N2 answer.** Renamed **Danu Talis → Tír na nÓg**. Its danger is enchantment: visitors lose track of time and purpose, like the Lotus-eaters. Time isn't literally twisted; you just stop noticing it passing (the Oisín legend).

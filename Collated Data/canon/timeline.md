@@ -9,8 +9,8 @@ Dates are in **CV**. World Anvil dates are shifted **−620** [Resolved A1/G1]. 
 | The beginning | Everything is one haze of life, death, light, dark, cold and heat. A **will** emerges, matter converges on it, and the first worlds form. On one world, light and darkness separate and each gains a will. Life separates from death. | [ON:Plot Big History] |
 | Ancient | Beings of light and of darkness thrive. **Twilight creatures** (fragile, short-lived, no strong affinity) arise at the border between them. | [ON:Plot] |
 | Ancient | **The first collision.** Light and dark converge on one side of the world. Their war produces **beasts of raw power** (instinct, no affinity), which blow both sides apart. | [ON:Plot] |
-| Ancient | Demons, dragons, fairies and giants roam and fight. Humans live as prey in underground tunnel networks. The collision kills most of the great powers and most of humanity, and the tunnels are forgotten. | [ON:General Dungeons] |
-| — | Humans multiply on their patch of land, hunt the last monsters into legend, and leave the tunnels, which become monster nests (later **dungeons**). Dragon scales, giant hides, and demon and fairy cores survive as rare relics. | [ON:General] |
+| Ancient | Demons, dragons, angels and giants roam and fight. Humans live as prey in underground tunnel networks. The collision kills most of the great powers and most of humanity, and the tunnels are forgotten. | [ON:General Dungeons] |
+| — | Humans multiply on their patch of land, hunt the last monsters into legend, and leave the tunnels, which become monster nests (later **dungeons**). Dragon scales, giant hides, and demon and angel cores survive as rare relics. | [ON:General] |
 
 ## The First Hero (~500 CV)
 
@@ -19,17 +19,19 @@ Dates are in **CV**. World Anvil dates are shifted **−620** [Resolved A1/G1]. 
 | **~0 CV** | **The 1st collision** (as humans count them). Humans emerge from it. | [Resolved A3, H2] |
 | ~500 | **The 2nd collision** approaches. It would have reset life, but **Adam redirects it**. | [Resolved H2] |
 | ~500, 31/1 | **Departure.** Monsters enter the continent, a sign of approaching doom. The best warriors sail out. A peasant boy, **Adam**, slips away alone. | [WA Hero's Journey; Resolved A3] |
-| ~500, 7/2 | Adam reaches the **Eternal Desert**. | [WA] |
-| ~500, 16/7 | He reaches the **floating islands** and collects indigo (gravity) stones. | [WA] |
-| ~500, 22/7 | **Trouble at sea**: he witnesses the **Three-Tails** (shark) fighting the **Four-Tails** (bird). His boat is wrecked. | [WA] |
-| ~500, 24/7 | **The Land of Gods**: god-like beings befriend him, give him an **orange (life) stone**, upgrade his gear, and teach him to use his **mana**. | [WA] |
+| ~500, ~7/2 | Adam reaches the **Eternal Desert**, a short crossing over the **land bridge** in the continent's northeast. | [WA; Adav ch30; author, 2026-12-01] |
+| ~500, ~1+ month later | Heading **northwest**, he reaches the **Hanging Gardens** (the floating islands). He collects gravity stones there and builds **a flying machine** with them. | [WA; author, 2026-12-01] |
+| ~500, ~6 months on | On the way to **Olympus**, the flying machine **falls into the sea**. He witnesses the **Three-Tails** (shark) fighting the **Four-Tails** (bird) and is wrecked. | [WA; author, 2026-12-01] |
+| ~500, soon after | **The Land of Gods = Olympus**: god-like beings befriend him, give him an **orange (life) stone**, upgrade his gear, and teach him to use his **mana**. | [WA; author, 2026-12-01] |
 | ~500, 12/9 | He enters the **Giant Forest** and barely escapes its predators. | [WA] |
 | ~500, 14/9 – 1/10 | **Nadia**, a water sprite, nurses him. They fall in love. He promises to return. | [WA; Resolved B10] |
 | ~500, 1/10 | **The land above the trees**: wood elves capture him and then expel him. **En Ka** and **En Tsi** (young elves, ~30 years old) join him. | [WA] |
 | ~500, 16/10 | A forest **titan** agrees to carry the party. | [WA] |
 | ~500, 2/11 | **The bridge of lightning**: a land bridge guarded by the **Six-Tails** fox. *(The record ends here.)* | [WA] |
 | ~505 | Adam writes the record of the **Tailed Beasts**. | [WA; Resolved A3] |
-| after ~505 | Adam returns with **Excalibur** and **Clarent**. Clarent later disappears or is hidden, and its whereabouts are unknown. The **Ice Spire** at the heart of Hydoros is said to be his work. | [WA; ON:General; Resolved C7, G11] |
+| ~500s | Adam meets **both gods** and survives. Excalibur and Clarent are born. He **convinces the gods to hold the 2nd collision on the far side of the world**, away from humanity. | [Resolved K1, K3] |
+| ~500s | Somewhere on his journey, Adam befriends the **Nine-Tails**, a giant fox he rides and whose energy he can borrow. He brings it to the continent and puts it to **sleep underground** to keep it safe. Its presence deters creatures, and **its nine tails become the foundation of the leylines**. The continent's **9 (10) major locations** are founded on them. | [Resolved K4] |
+| after ~505 | **Adam returns**: the **first human to travel the world and survive**. He's greatly changed and brings many companions of many kinds. To humans he seems almost a god. Using the **Nine-Tails' unlimited energy**, he raises the **Ice Tower** as a show of power and brings **temporary peace** to warring humanity. Clarent later disappears or is hidden. | [WA; ON:General; Resolved C7, G11, K3] |
 
 ## Before the Adav story
 
@@ -81,6 +83,7 @@ Dates are in **CV**. World Anvil dates are shifted **−620** [Resolved A1/G1]. 
 | 882, 26/10 | Violet and Sophie are sent undercover to find the Dark Cult base. | [WA] |
 | 882, 27/10 | **Trouble at the northern prison.** Shou and Hiro are sent as backup. | [WA; Resolved D] |
 | 882, 28/10 – 5/11 | The base is found (in **Montefuera** for now, possibly Takht [Resolved H5]) and Rose is rescued. The Guardians, Seraphim and Mobile Corps III march on it. | [WA] |
+| after Sophie's rescue | **Adav and Arthur leave the continent** to explore the outside world. | [author plan, 2026-12-01] |
 | after 882 | **Light Cult saga**: Gray travels east to Takht, Shou trains in the north, Sophie is abducted, a tournament, an inter-kingdom conference and assassinations, then war. | [ON:Plot] |
-| **885**, 2/1 | **Departure to save the world.** The convergence begins again: the **3rd collision**, about 450–500 years after Adam's. Two ships sail: one to the **Isle of Light** (Gray, Sophie, Shou, Haru, Cherry, Dom, *Death) and one to the **Isle of Darkness** (Green, Blue, Violet, White, Rose, James, **Lucius**, the one who can wield Clarent). Death's place on the list is undecided. | [WA; Resolved G2/G15, H6] |
+| **885**, 2/1 | **Departure to save the world.** The convergence begins again: the **3rd collision**, about 450–500 years after Adam's. Two ships sail to stop the gods' clash, or to move it elsewhere. Each blade goes to the *opposite* god's isle, because its aura counters that isle's dangers:<br>• **Isle of Light**: **Lucius**, wielding **Clarent**. Its dark aura wards off the mind-dulling **white fog** and the ever-heavier mana.<br>• **Isle of Darkness**: **Shou**, wielding **Excalibur**, with **Gray, Sophie, Rose** and others (undecided). Excalibur's purifying aura counters the thinning mana and the **black fog that corrodes the body**.<br>The rest of each crew is undecided. The old WA crew lists are superseded. | [WA; Resolved G2/G15, H6, K4] |
 | ~888 | The watchtower countdown reaches zero. | [WA, derived] |

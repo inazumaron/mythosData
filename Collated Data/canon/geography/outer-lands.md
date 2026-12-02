@@ -1,6 +1,6 @@
 # Lands beyond the continent
 
-Beyond the continent the world belongs to monsters, gods and ancient powers. Each **Mystic Gem** (OneNote locations are canon [Resolved C6]) shapes the land where it gathers. A-rank adventurer expeditions go beyond the continent, generally to the Eternal Desert and rarely to the Hanging Gardens [ON:Power].
+Beyond the continent the world belongs to monsters, gods and ancient powers. **For the overall layout (the Light and Dark isles, and the four corners ruled by dragons, giants, demons and angels), see `world-map.md`.** The world is about **twice Earth's size**, and **leaving the continent is normally a one-way trip**: it usually ends in death, or takes a very long time. Creatures out there far outmatch ordinary humans [Resolved J1; author, 2026-12-01]. Each **Mystic Gem** (OneNote locations are canon [Resolved C6]) shapes the land where it gathers. A-rank adventurer expeditions go beyond the continent, generally to the Eternal Desert and rarely to the Hanging Gardens [ON:Power].
 
 | Land | Gem / power | Known for |
 |---|---|---|
@@ -10,7 +10,7 @@ Beyond the continent the world belongs to monsters, gods and ancient powers. Eac
 | Eternal Warzone / Barrens | Green | Time runs wild; five warring races |
 | Niflheim | Blue | Ice; giants and demons |
 | Hanging Gardens of Babylon | Indigo | Floating islands; the Silenced |
-| Reverse Gravity | Violet | Warped space; the Four-Tails |
+| Reverse Mountains (Reverse Gravity) | Violet | Warped space; dragons; the Four-Tails; the sleeping Dragon of Time |
 
 ## The Eternal Desert
 
@@ -67,6 +67,8 @@ Also called **the Flying / Floating Islands** [WA].
 
 ## Atlantis
 
+- Sunken **beneath the sea**, between the Light and Dark isles. The world map marks it with a **whirlpool** symbol [Resolved M4].
+
 - Humans found the **Yellow Mystic Gems** here early on. Their power was too much for the island, and it **collapsed and sank** [ON:General].
 - The **Atlanteans** still use the gems sparingly to power their weapons [ON:General].
 - Ashan's pendant is a yellow gem [Resolved F9].
@@ -74,6 +76,15 @@ Also called **the Flying / Floating Islands** [WA].
 ## The Eternal Warzone (the Barrens)
 
 - A barren land where **the flow of time is severely twisted**. **Green Mystic Gems** make creatures grow from infancy to adulthood in days, so the races breed fast and compete endlessly [ON:Locations; ON:General].
+- **Time warps around the gems themselves, even without touching them** [author, 2026-12-02]:
+  - Getting near one without the right measures can **age you to death**, or **temporarily send you back** years.
+  - The effect scales with **natural lifespan**. The Warzone's natives are short-lived, so they jump from infant to adult. A human shifts by roughly **1–10 years**.
+  - That's why the voyage needs someone who **can see the flow of mana** to steer around the gems: **Sophie**, whose crew (bound for the Isle of Darkness) **crosses the Warzone**, and **Green** on the other crew.
+- **Underground** [author, 2026-12-02]:
+  - **Dwarves** live beneath the Warzone (Adam's dwarf companion likely came from here, implied).
+  - Other underground creatures compete with them: perhaps a **hive mind** or **tunnelling beasts** (TBD).
+  - The underground races aren't "losers" of the surface war. Whatever drove them down centuries ago, they're **adapted** to that life now.
+- **Dragon slayers** [author, 2026-12-02]: a **title**, comparable to the Marked system, given to powerful individuals who **slay a dragon**. Earning it grants **even more power**.
 - Inhabitants are divided into **surface dwellers**, **subterraneans** and **nomads**. Six surface kinds are listed, one seen only at night, but only five are described [ON:Locations]:
   - **Orcs**: thousands, at the center. Strong, bloodthirsty, some with a berserker trait. They challenge the other races daily.
   - **Centaurs**: hundreds to thousands. Proud warriors who carry heavy weapons over long strides, and use simple enhancement and bows. They hunt minotaurs and dragonkin in groups.
@@ -81,24 +92,89 @@ Also called **the Flying / Floating Islands** [WA].
   - **Dragonkin**: few. Each worth about 10 orcs. Light, durable, magic-resistant hide; advanced magic; sharp senses.
   - **Trolls**: many but physically weak. Masters of curses and dark arts in groups, able to wear down even dragonkin.
 
+- **Location**: on the **Dark isle**, **north of the Reverse Mountains** and **south of the black fog / River Styx** [author, 2026-12-02]. The Isle of Darkness crew crosses it.
+
 ## Niflheim
 
+- A vast land of ice **east of Olympus**, in the north. Its main residents are **giants and demons** [author, 2026-12-02].
 - **Blue Mystic Gems** absorb the surrounding energy, leaving the land **ice-cold and inactive**. Only beings with very high body heat and life (the **giants**) or no need for heat (the **demons**) survive [ON:General].
 
-## Reverse Gravity
+## Olympus (the Land of Gods)
 
+- **The tip of the Light isle's arm**, attached to the end of the **Giant Forest**. It mirrors the Reverse Mountains at the tip of the Dark isle's arm [Resolved M1].
+- **The far northwest** corner of the world: the **giants'** domain, and home of **the gods of Space**, the Olympians who embody phenomena (Zeus the sky and lightning, Poseidon the seas, Apollo the sun…; no Hades) [author, 2026-12-02]. → `../cosmology/creation-and-collisions.md#the-other-powers-space-and-time`
+- Adam learned to use mana here, and was given an orange stone [WA].
+
+## The Reverse Mountains
+
+Called the **Peaks of Reverse Gravity** in OneNote. It's the same place: **space is warped** here because **violet gems are abundant** [Resolved M1]. It sits at the **tip of the Dark isle's arm**, mirroring Olympus.
+
+- **The far southeast** corner of the world: the southern tip of the **Dark isle**, and the domain of the **dragons** [author, 2026-12-02].
+  - A reverse-mountain dragon is a force you don't normally challenge, **comparable to a Marked** in human terms. Slaying one earns the title **dragon slayer**.
+- **The Dragon of Time** sleeps **deep beneath its waters**. When it wakes, a **collision** begins [author, 2026-12-02].
 - The **space itself is warped** for outsiders. This isn't the indigo gems' doing [ON:General].
 - **Violet Mystic Gems** here are partly active and teleport anything that comes near, so they're very hard to collect [ON:General].
 - The **Four-Tails** wanders its peaks, making the air near-impossible to cross [ON:General].
 
+## The Abyss, Tartarus and the River Styx
+
+The Dark isle's heart, and the mirror image of Alfheim [author, 2026-12-02]:
+
+| Ring | Light isle | Dark isle |
+|---|---|---|
+| Outer barrier | The Mirror (white fog) | **The River Styx and the black fog**, which corrodes the body |
+| Inner land | Alfheim | **Tartarus** |
+| Center | Yggdrasil | **The Abyss** |
+
+- **The Abyss** is the **northeast** corner of the world: the **demons'** domain, and home of the **God of Darkness and Chaos**. The **Eight-Tails** wanders its depths [ON:General; WA].
+
 ## Other named lands
 
-- **The Mirror** and **Alfheim**: plains where the **Five-Tails** roams. Its power creates the Mirror [ON:General].
-- **The Forest of Death**: roamed by the **Two-Tails** [ON:General].
-- **The Abyss**: the depths where the **Eight-Tails** wanders [ON:General; WA].
-- **Danu Talis**: the **Temple of Land**, holding the Seven-Tails, lies in its depths [ON:General].
+- **The Mirror** lies **beyond the bridge of lightning** [author, 2026-12-01]:
+  - one huge, flat, **silver, mirror-like plain of liquid** that **hardens under force**. You can walk or run across it, but the moment you stop pressing on it, it turns liquid again and **slowly swallows you**. You can't rest;
+  - the whole place is covered in **thick white fog** that **dulls the mind**. Thoughts go light and fuzzy, hallucinations come, and thinking itself becomes hard;
+  - **one of the most dangerous places in the world**, though almost nothing lives there: the land itself is the threat [author, 2026-12-01];
+  - **How Adam crossed it is TBD.** His twin companions (the elf siblings **En Ka and En Tsi**, implied) didn't know how to cross, but knew what happens to those who try [author, 2026-12-01]. **Adav and Arthur aren't currently planned to cross it** [author, 2026-12-01];
+  - the **Five-Tails** (all elements and illusion) roams it, and its power **creates** the Mirror [ON:General].
+- **Alfheim** lies **beyond the Mirror**: the **land of mana**, home of the **high elves** (both names are temporary) [author, 2026-12-01]. The **Five-Tails** also roams its plains [ON:General].
+  - **Mana is overwhelmingly dense.** Moving feels like wading through water.
+  - **Everything is alive**, including things that shouldn't be: a stream, a boulder, the trees can move.
+  - Unlike everywhere else, mana here is **static and unchanging** rather than volatile. Its living things live for **centuries**. Because Alfheim is close to where collisions happen, **very few** survive more than one; ancient survivors exist, but they're extremely rare [author, 2026-12-02].
+  - **Yggdrasil, the World Tree**, stands at its center. It's rooted on mountains, its leaves reach the clouds, and it's visible from beyond the Mirror, from the Giant Forest, and faintly from Olympus.
+  - **The God of Light and Order lives inside it**: the god Luminism worships [Resolved K1]. Yggdrasil is faintly visible even from the continent [author, 2026-12-01]. → `../cosmology/creation-and-collisions.md#the-two-gods`
+  - **Approaching the tree** is extremely dangerous. As in the Mirror's fog, the mind stops working, but here **the concept of change itself ceases**. You need very careful preparation just to keep existing near it.
+- **Tartarus**: the **only land inside the black fog**, mirroring Alfheim inside the white fog. The **Forest of Death** is part of it, and the **Two-Tails** roams there [ON:General; Resolved M3].
+- **Tír na nÓg** (formerly "Danu Talis") [Resolved M4, N2]:
+  - A huge **living plant creature**, island-sized and shaped like a six-pointed star, in the southern seas.
+  - On its surface live the **"classic" small fairies**, ruled by **Titania and Oberon**. **Smaller dragon varieties** live there too.
+  - **Its danger is enchantment, not violence** [author, 2026-12-02]. Visitors **lose track of time and purpose**, like the Lotus-eaters of Greek myth. Time passes normally, but you stop noticing it, and you don't *want* to leave. *(It echoes the Irish legend of Oisín, who spent what felt like three years in Tír na nÓg and returned home to find three hundred had passed.)*
+  - The **Temple of Land**, holding the **Seven-Tails**, lies in its depths [ON:General].
 - **The Temple of Water**: northwest of the continent, holding the Three-Tails' sealed power [ON:General].
-- **The Land of Gods**: beings "akin to Gods" who taught Adam to use mana and gave him an orange stone [WA].
-- **Olympus** and **Tartarus**: older WA gem locations (orange, and the Two-Tails' "dead forest"), replaced by the OneNote versions [Resolved C5, C6].
-- **The Isle of Light** and **the Isle of Darkness**: the destinations of the 885 departure [WA].
+- **Olympus**: see its own section above. Adam reached it after his flying machine fell into the sea beyond the Hanging Gardens. (WA once listed Olympus as an orange-gem source, which fits the gods' gift; OneNote places the main orange deposits in the Giant Forest [Resolved C6].)
+
+### Adam's route (~500 CV)
+
+| Step | Leg |
+|---|---|
+| 1 | Continent → **Eternal Desert** (land bridge, northeast) |
+| 2 | → **Hanging Gardens**, travelling northwest (~1+ month); builds a flying machine from gravity stones |
+| 3 | → toward **Olympus** (~6 months); falls into the sea mid-journey and sees the Three-Tails and Four-Tails fighting |
+| 4 | → **Olympus / Land of Gods** |
+| 5 | → **Giant Forest** (Nadia, the elves, the titans) |
+| 6 | → **the bridge of lightning** (the Six-Tails) |
+| 7 | → beyond the bridge: **the Mirror** (how he crossed is TBD) |
+| 8 | → **Alfheim** and **Yggdrasil** *(whether Adam reached it is unstated)* |
+
+Sources: [WA; author, 2026-12-01].
+
+**Why Adam survived** [author, 2026-12-01]:
+- His first two stops were the nearest outer lands.
+- In the Desert he made **fire-proof armor from white-hat leaves**.
+- **Flying** cut months off his travel. It also made him a target for flying creatures, so he had to **stay low**.
+
+**Why most humans don't come back.** The waters are treacherous, the landmasses are months apart, and the creatures are beyond anything an ordinary human could fight. A voyage out is usually one-way.
+- **The Isle of Light** and **the Isle of Darkness**: the two gods' sides of the world, and the destinations of the 885 voyage [WA; Resolved K3, K4].
+  - **Isle of Light**: **white fog** that dulls the mind, and mana that grows **ever heavier**. This is the side of Alfheim and Yggdrasil. Its people (the **elves**) live very long lives by the nature of the place.
+  - **Isle of Darkness**: **black fog** that doesn't touch the mind but **corrodes the body**, and mana that grows **ever thinner**.
+  - Each isle is countered by the blade born from the *other* god: Clarent on the Isle of Light, Excalibur on the Isle of Darkness. → `../items/legendary-swords.md`
 - **The Twilight Islands**: an empty WA category. They probably tie to the "twilight beings" of the creation myth (implied).

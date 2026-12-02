@@ -15,6 +15,7 @@
   - Around the first hero's time, people tried living in them again, and gave up because of the monsters.
   - Once humans could fight better, dungeons became **farms** for valuable monster parts.
   - Overhunting drove some monsters **extinct**, so regulations were brought in.
+- **Where the monsters come from.** Undisturbed, mana-rich dungeons and caves can **spawn new creatures** from volatile mana (spontaneous life), which then try to survive and breed [author, 2026-12-01]. → `../magic/mana-and-energy.md`
 - **What's inside.** Some hold **ancient relics** (dragon scales, cores, gear that lasts around 500 years), or monsters changed by them.
 - **881, 15/1: "Dregs from the past".** Dungeons suddenly spike in rank, as powerful monsters appear where they shouldn't [WA].
 

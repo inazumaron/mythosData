@@ -6,7 +6,7 @@
   - **Dragon scales**: very durable and sharp.
   - **Giant hide**: insulating and durable. More malleable than scale, but harder to work than leather.
   - **Demon cores**: orbs of magic with varying properties, hard to find in nature.
-  - **Fairy cores**: similar to demon cores.
+  - **Angel cores** (formerly "fairy cores"): similar to demon cores.
   - Remains of smaller ancient creatures.
 - **In dungeons.** Dungeons can hold these relics, or monsters that ate them or were changed by them. They also hold ancient equipment, at least the parts that degrade slowly (around 500 years).
 

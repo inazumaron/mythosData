@@ -7,14 +7,23 @@ The OneNote version is canon [Resolved C5]. The names are folklore-based placeho
 | # | Name | Form | Domains granted | Current state and location | Source |
 |---|---|---|---|---|---|
 | 1 | **Ichibi no Shukaku** | Bear covered in sand and strong winds [WA] | Wind and sand | **Sealed** in the **Temple of Wind**, Eternal Desert | [ON; WA form] |
-| 2 | **Nibi no Nekomata** | Cat wreathed in black and purple flames [WA] | Death and decay | **Roaming** the **Forest of Death** | [ON; WA form] |
+| 2 | **Nibi no Nekomata** | Cat wreathed in black and purple flames [WA] | Death and decay | **Roaming** the **Forest of Death**, part of **Tartarus** on the Dark isle [Resolved M3] | [ON; WA form] |
 | 3 | **Sanbi no Isonade** | Shark [WA] | Water and blood | **Split**: its body roams the seas near the continent, and its power is sealed in the **Temple of Water**, NW of the continent | [ON] |
-| 4 | **Yonbi no Sokou** | Giant long-necked bird [WA] | Poison and gravity | **Wandering** the **Peaks of Reverse Gravity**, making the skies near-impossible to cross | [ON] |
+| 4 | **Yonbi no Sokou** | Giant long-necked bird [WA] | Poison and gravity | **Wandering** the **Reverse Mountains** (Peaks of Reverse Gravity), making the skies near-impossible to cross [Resolved M1] | [ON] |
 | 5 | **Gobi no Hokou** | Horse with ever-changing fur [WA] | All elements and illusion | **Free**, wandering the plains of **the Mirror** and **Alfheim**. Its power *creates* the Mirror | [ON] |
 | 6 | **Rokubi no Raijuu** | Fox with fur of lightning [WA] | Electricity and light | **Sealed** in the **Temple of Lightning** on the shores of the Giant Forest. It causes the great thunderstorms | [ON; WA] |
-| 7 | **Nanabi no Kaku** | Unrecorded by Adam [WA] | Earth and body | **Sealed** in the **Temple of Land**, in the depths of **Danu Talis** | [ON] |
+| 7 | **Nanabi no Kaku** | Unrecorded by Adam [WA] | Earth and body | **Sealed** in the **Temple of Land**, in the depths of **Tír na nÓg** | [ON] |
 | 8 | **Hachibi no Orochi** | Eight-headed serpent, the largest [WA] | Darkness and souls | **Wandering** the depths of **the Abyss** | [ON; WA] |
 | 9 | **Kyuubi no Yokou** | Unknown | Fire and power | **Asleep beneath the whole continent**. Its presence wards off most threats. If it wakes, "all hell will be set loose" | [ON; Resolved G11] |
+
+## The Nine-Tails and the continent [Resolved K4]
+
+- **It isn't native to the continent.** Adam befriended it on his journey. He **rode it**, a giant fox, and could **borrow its energy and mana**.
+- **He brought it home and put it to sleep underground** to keep it safe. That's why it's asleep beneath the continent.
+- **Its presence deters** most creatures from approaching the continent.
+- **Its nine tails are the foundation of the leylines.** The continent's **9 (10) major locations** were founded on them. → `../society/architects-and-leylines.md`
+- Adam raised the **Ice Tower** with its energy. → `../geography/nations.md#hydoros`
+- Its old WA entry ("location unknown") reflects what the public knows. The truth is known to few (implied).
 
 ## Notes
 

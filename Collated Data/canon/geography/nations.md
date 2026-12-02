@@ -11,7 +11,7 @@
   - Roman-style architecture: round arches, thick walls, barrel vaults [ON:Locations].
 - **The Ice Spire / Ice Tower.**
   - A spire of ice at the heart of the capital, about **100 m** tall, melting far more slowly than normal ice. Said to have been twice that height hundreds of years ago [ON:Locations].
-  - Formed by the **first hero** [WA].
+  - Formed by the **first hero**, Adam, on his return, using the **Nine-Tails' unlimited energy**. It was a **show of power** to force peace on warring humanity [WA; Resolved K3].
   - Seen from afar as "a large tower of ice" [Adav ch43].
 - **Government.** A monarchy: one king plus a council, with power delegated to nobles over smaller areas [WA]. The royal family is **Royalblood** (Princess Rose) [WA]. A **royal court** includes Lucius Darkstar, Michael Light and Edward Ironshield [ON:Characters].
 - **Military.** A head general and generals: Edward Ironshield, Ren Silvershot, Hiro Whiteflash, Haru Swiftfeet, Nick, Bison and Newgate [ON:Characters]. → `../factions/mobile-corps.md`
@@ -45,6 +45,7 @@ Name *TBD* (World Anvil: Arthos, the "Frozen Prison"; also Granos) [Resolved D].
 - More than 1,000 prisoners. Supplies come from the northern town. Most prisoners must **hunt their own food** in the tundra at set hours. Inside, they move freely, but can't get out through the entrance or the offices [WA].
 - **Warden: Aegir** (7 Swords, Water) [Resolved G7]. **Vice Warden: Cherry Silencer**. Her anti-magic mana makes the whole ward a **no-magic zone**: no spells can be cast inside, and no outside magic can get in [WA].
 - **Gangs:** led by **Darius Bane**, **Shen Flowingfist** (renamed from "Yang", a placeholder) and **Qip the Ancient** [WA; Resolved I2].
+- **Qip the Ancient is secretly the Head Archmage.** He's one-quarter elf, the grandson of one of Adam's companions, and lives here **in a cell by choice**. He alone can use magic inside Cherry's field, because he understands her power well enough to work around it [Resolved K4, K5]. → `../factions/archmages.md`
 - **882, 27/10**: the prison comes under attack, and Shou and Hiro are sent as backup [WA].
 
 ## Linginam

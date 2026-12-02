@@ -2,6 +2,14 @@
 
 The one large landmass where humans can live: "the most stable and with the safest creatures roaming the land" [WA]. Its name is *TBD*. "Human Capital" is retired [Resolved A2]. Mountain ranges or steep cliffs ring most of the coast, except in the northwest and southeast [WA]. The **Nine-Tails sleeps beneath it**, and its presence wards off most threats [ON:General; Resolved G11].
 
+## Scale
+
+Author's eyeball estimate [Resolved J1]:
+- **The continent** is roughly **Australia- to Africa-sized**.
+- **The whole world** is about **twice Earth's size**.
+
+So humanity holds only a small fraction of the world.
+
 ## Layout by direction
 
 The OneNote location table is canon [Resolved A4, D]. Each region takes its naming and culture from a real-world culture. The table uses two sets of directions: a **cardinal ring** (North, South, East, West) around Hydoros, and an **outer ring** (N, NE, E, SE, S, SW, W, NW) beyond it.
@@ -50,6 +58,15 @@ The OneNote location table is canon [Resolved A4, D]. Each region takes its nami
 - Higashiro's notes also mention an "East tower".
 
 Together these suggest a ring of **ancient towers** around the continent (implied).
+
+## The 9 (10) major locations [Resolved K4, K5]
+
+- **Nine avatar locations**, one on each of the Nine-Tails' nine tails (its leylines) [Resolved K6]:
+  - **Hydoros**, at the center;
+  - the **eight outer-ring regions**: **N** (Norse), **NE** (Russian), **E: Takht**, **SE: Taphae**, **S** (the ancient forest civilization), **SW: Higashiro**, **W** (Mexican), **NW** (Canadian).
+- **Major places without an avatar**: the **inner cardinal nations**, which are the **Norwegian North, Linginam, Chakravira and Montefuera**, plus the **Brazil-based** civilization in the southwest [Resolved K5, K6].
+- **Why the southwest has two.** **Higashiro** (Japanese basis) lies behind a **large mountain range**, hard to reach and hidden from view. It holds an avatar. Over time a second civilization (Brazilian basis) grew at the **base of those mountains** and became a major place in its own right.
+- **The inner nations' specialties** (Ugnawin, Tattras, Cinería, chimeras) are their **own developments**, each **influenced by a neighboring avatar region**. So each outer region's specialty shares an origin with a nearby inner nation's [Resolved K7]. Suggested pairings are in `../../open-questions.md` K7.
 
 ## Climate and terrain
 

@@ -19,6 +19,14 @@ That's why mages can switch between kinds of magic more easily than fighters can
 - **Everyone has energy, and each person's is different** [Adav ch3]. Salia's is cold and flows like a stream.
 - **Hair reflects energy.** Lightning-style students' hair turns red as they advance. Adav's blue hair is read as a water affinity [Adav ch1, ch12, ch19]. This fits OneNote's idea that a discipline **reshapes one's mana** [ON:Martial].
 
+## Spontaneous life (abiogenesis) [author, 2026-12-01]
+
+Life arising from non-living mana is **far more common** in this world than in ours.
+
+- Mana that hasn't taken a form (mostly in the air, but also in underground magma and similar places) is **volatile**. The odds of it combining into something living are low, but **not zero**.
+- This is why **monsters appear in dungeons and caves**. In mana-rich places that are rarely disturbed, new creatures can arise, try to survive, and, if they manage, multiply.
+- **Alfheim** is the extreme case: everything is alive. There the mana is **static** instead of volatile, so its creatures don't change and can live for centuries or longer. → `../geography/outer-lands.md`
+
 ## Manipulation [ON:Magic]
 
 - **Magic is the act of manipulating mana**, usually magical mana. Dormant mana can be given **instructions** that change its properties: turning it into an element, hardening it, making it heal.

@@ -2,6 +2,7 @@
 
 ## Leylines
 
+- **Where they come from.** The continent's leylines are founded on **the nine tails of the sleeping Nine-Tails**, which Adam brought here. The **9 (10) major locations** sit on them [Resolved K4].
 - **What they are.** Underground rivers of flowing mana, an effectively **infinite power source**, but deep underground [ON:General; Adav ch24.5].
 - **Tapping them.** Long **rods** of special material are bored deep underground to bring the mana to the surface. The rods double as building foundations, with **circuitry** running through the walls. People plug devices into these lines to make light, water, fire and more [ON:General].
 - **Everyday uses** [Adav ch6, ch13, ch24.5; ON:General]:

@@ -36,7 +36,7 @@ Formed **7/12/880** when Gray answers a request for a rogue [WA]. The Trio's tim
   - He beats and spares the **ex-Dagger 4**.
   - He stumbles into **Raka's restaurant**, where the chef says his brother (Adav) is the strongest he knows.
 - He lives on the orphanage roof [WA].
-- **885**: on the Isle of Light team [WA].
+- **885**: heads to the **Isle of Darkness** with Shou and Sophie [Resolved K4].
 
 ### Shou Fireheart
 
@@ -53,7 +53,7 @@ Born **862** (18). Male, red eyes, short neat red hair [WA].
   - He beats Izzy in a spar.
   - He fights **Peace** during Sophie's rescue.
 - **882**: sent to the northern prison with Hiro [WA].
-- **885**: on the Isle of Light team [WA].
+- **Wields Excalibur.** He carries it on the 885 voyage to the **Isle of Darkness** [Resolved K4].
 
 ### Sophie Winterbloom
 
@@ -71,8 +71,8 @@ Born **864** (16). Female, 5'5", long blonde hair to the waist, porcelain skin. 
   - She scores well in the school tournament but loses to a more experienced student. She's offered a candidacy for **Caster**, and declines it to seek a cure for Red.
   - The **Light Cult abducts** her for her power. She resists by barricading herself in, and traps **Justice** in ice.
   - In the war arc she hunts the Four Pillars with Arthur, using **wind magic**.
-- **Arthur** ("Winterbloom") was a prodigy at the Guardian school before Green. After the "**white cult incident**" he left to explore **beyond the continent**. That departure and his "exile" are probably the same event [ON:Characters; Resolved H8]. Later he's back: involved with the Light Cult issue, saving Rose from an assassination, and using **light magic** [ON:Plot]. Adav gave him a **signal scroll** for summoning help [Resolved H9].
-- **885**: on the Isle of Light team [WA].
+- **Arthur** ("Winterbloom") was a prodigy at the Guardian school before Green, and was later exiled. Through the 870s he **travelled the continent**: his ~874 letter's "beyond" means beyond Hydoros [ON:Characters; Resolved H8, J1]. He leaves the continent itself only **with Adav, after Sophie's rescue** [author plan; Resolved J1]. Later he's back: involved with the Light Cult issue, saving Rose from an assassination, and using **light magic** [ON:Plot]. Adav gave him a **signal scroll** for summoning help [Resolved H9].
+- **885**: heads to the **Isle of Darkness** with Gray and Shou [Resolved K4]. Her **magical eye** guides the crew past the **green gems of the Eternal Warzone** [author, 2026-12-02].
 
 ---
 
@@ -131,7 +131,7 @@ Known only as **White**. Born **853** (27). Female, 5'5", bright grey eyes, whit
 - **Personality.** Dislikes fighting. Loves gardening, peaceful nights on rooftops, and small furry animals. Ignores attention [WA].
 - **881**: Faith manipulates her into attacking the Trio, and **Blue** stops her [WA].
 - **Arc.** Once her old enemy is dealt with, she feels aimless, so Black suggests the 885 voyage [ON:Characters].
-- **885**: on the Isle of Darkness team [WA].
+- **885**: voyage role **undecided**. (The old WA list had them on the Isle of Darkness team [Resolved K4].)
 
 ### Violet Void
 
@@ -145,7 +145,7 @@ Born **850** (30). Female, 5'7", dark purple eyes, wild bright purple hair, tann
   - **Seraphim at 19 (869)**, alongside Black, Red and White.
 - **Motto.** "Friends are those that have your back even without anything in it for them."
 - **882**: goes undercover in the Dark Cult and stays inside to keep them in place until the raid [WA].
-- **885**: on the Isle of Darkness team [WA].
+- **885**: voyage role **undecided**. (The old WA list had them on the Isle of Darkness team [Resolved K4].)
 
 ### Blue Eye ("Moon")
 
@@ -160,7 +160,7 @@ Born **833** (47). Female, 5'8", **blue and orange eyes** (Magical Eye, implied)
   - She joined the Seraphim around **873**.
 - **Habit.** Disappears now and then [WA].
 - **881**: saves the Trio from White [WA].
-- **885**: on the Isle of Darkness team [WA].
+- **885**: voyage role **undecided**. (The old WA list had them on the Isle of Darkness team [Resolved K4].)
 
 ### Green Healer ("Spring")
 
@@ -178,7 +178,7 @@ Born **863** (17). Female, 5'1", bright blue eyes with a **green cross pattern**
   - Later, **Sophie**, whose mana resembles Arthur's, becomes her rival. Green refuses to teach her about the magic eyes and resents Red helping her.
 - **882**: devastated by her own performance at the temple attack. She saves Red, then **returns to her master**, a healer in the city just north of Hydoros, to finish her training [ON:Plot; Resolved G9].
 - **Personality.** Hates violence. Loves gardening, baking sweets, and playing with kids. Afraid of big animals and bugs [WA].
-- **885**: on the Isle of Darkness team [WA].
+- **885**: on the **Isle of Light** crew (implied). Like Sophie on the other crew, she can **see mana flow**, which both voyages need [author, 2026-12-02].
 
 ---
 
@@ -198,7 +198,7 @@ Born **860** (20). Female, 5'6", bright blue eyes, light blue hair. Chaotic good
   - Survives an assassination attempt, saved by **Arthur**.
   - Is captured at the cult base and rescued.
   - Officially "disappears" to keep working undercover.
-- **885**: on the Isle of Darkness team, with James [WA].
+- **885**: heads to the **Isle of Darkness** with the Trio [Resolved K4]. (WA also listed James.)
 
 ### Lucius Darkstar
 
@@ -210,7 +210,7 @@ Born name **Lucio Darkstar**. Male, 6', dark red eyes, sleek raven-black hair, p
   - A pressured noble heir. His parents died of a **magical illness** when he was 16, and he grew the family fortune.
   - He mastered converting life into magic and back. He founded the Dark Cult at 20, and won enough favor with the people to earn a court seat.
 - **Clarent.** He is the one who can wield it [Resolved H6].
-- **885**: on the **Isle of Darkness** team, deliberately [WA; Resolved H6].
+- **885**: heads to the **Isle of Light** with Clarent, deliberately [Resolved H6, K4].
 
 ### Michael Light
 
@@ -268,7 +268,7 @@ Female, 5'6", sharp yellowish eyes, long bright green hair to the waist, light b
   - General by her early twenties, then the 10 Bows mark, then the Mobile Corps.
 - **Personality.** Sleeps whenever nothing's happening, yet senses danger in her sleep. Hates arrogance and waste [WA].
 - **882**: leads the search for Rose [WA]. *(The rooftop scene with Gray is cut [Resolved H1].)*
-- **885**: on the Isle of Light team [WA].
+- **885**: voyage role **undecided**. (The old WA list had them on the Isle of Light team [Resolved K4].)
 
 Other generals: Nick, Bison, Newgate, plus Grigori, Taarush and Gloria (affiliation unclear) [ON:Characters]. → `../society/military.md`
 
@@ -292,7 +292,7 @@ Born **843** (37). Female, 5'7", pale white eyes that look pink, artificially pi
   - Yang became her assistant, and she became more cheerful and responsible.
 - **Personality.** Craves praise and power, and trains in secret.
 - Quote: "Yes, yes. I know I'm the best in what I'm doing, but don't let that stop the praises from coming~"
-- **885**: on the Isle of Light team [WA].
+- **885**: voyage role **undecided**. (The old WA list had them on the Isle of Light team [Resolved K4].)
 
 ---
 
