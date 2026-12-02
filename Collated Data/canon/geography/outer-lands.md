@@ -84,13 +84,49 @@ Also called **the Flying / Floating Islands** [WA].
   - **Dwarves** live beneath the Warzone (Adam's dwarf companion likely came from here, implied).
   - Other underground creatures compete with them: perhaps a **hive mind** or **tunnelling beasts** (TBD).
   - The underground races aren't "losers" of the surface war. Whatever drove them down centuries ago, they're **adapted** to that life now.
-- **Dragon slayers** [author, 2026-12-02]: a **title**, comparable to the Marked system, given to powerful individuals who **slay a dragon**. Earning it grants **even more power**.
-- Inhabitants are divided into **surface dwellers**, **subterraneans** and **nomads**. Six surface kinds are listed, one seen only at night, but only five are described [ON:Locations]:
-  - **Orcs**: thousands, at the center. Strong, bloodthirsty, some with a berserker trait. They challenge the other races daily.
-  - **Centaurs**: hundreds to thousands. Proud warriors who carry heavy weapons over long strides, and use simple enhancement and bows. They hunt minotaurs and dragonkin in groups.
-  - **Taurens / Minotaurs**: few. About 12 ft tall, each as strong as about 100 orcs. Their weapons are ten times normal weight, so every strike makes a shockwave.
-  - **Dragonkin**: few. Each worth about 10 orcs. Light, durable, magic-resistant hide; advanced magic; sharp senses.
-  - **Trolls**: many but physically weak. Masters of curses and dark arts in groups, able to wear down even dragonkin.
+### The five warring races
+
+**Five dominant species** are locked in constant war, each holding a part of the land [author, 2026-12-03]. Inhabitants are divided into **surface dwellers**, **subterraneans** and **nomads** [ON:Locations].
+
+```
+        Taurens  |  Centaurs
+      (NW)       |       (NE)
+           -- Orcs --
+            (center)
+      (SW)       |       (SE)
+        Trolls   |  Dragon kin
+```
+
+| Race | Territory | Fights | Nature |
+|---|---|---|---|
+| **Orcs** | **The center**, the largest share of the land | **All four** of the others | The most numerous by far. Thousands, strong and bloodthirsty, some with a berserker trait [ON:Locations]. Their numbers let them hold four fronts at once |
+| **Taurens** (minotaurs) | **Upper left** (NW) | Orcs (SE), centaurs (E), trolls (S) | Few, but far stronger individually. About 12 ft tall, each as strong as ~100 orcs. Their weapons are 10× normal weight, so every strike sends out a shockwave [ON:Locations] |
+| **Centaurs** | **Upper right** (NE) | Taurens (W), orcs (SW), dragon kin (S) | Very fast and agile. They fight with **speed and momentum**, carry heavy weapons over long strides, and use simple enhancement and bows [ON:Locations] |
+| **Trolls** | **Lower left** (SW) | Taurens (N), orcs (NE), dragon kin (E) | Weak individually but **many**, which evens out their collective strength. They wield **dark magic** and group curses that can wear down even dragon kin [ON:Locations] |
+| **Dragon kin** | **Lower right** (SE), nearest the **Reverse Mountains** and the true dragons | Centaurs (N), orcs (NW), trolls (W) | The **fewest** and the **strongest individually**. They're closely related to **dragons**: tough scales, **breath attacks**, and limited magic [author, 2026-12-03] |
+
+*(OneNote listed six surface kinds, one seen only at night. You now describe five, so the night race is dropped unless you bring it back. It also credited dragon kin with "advanced" magic, while you now say "limited". The newer version is used here.)*
+
+### Dragon slayers
+
+- **The title.** It's earned by **slaying a dragon**. The **slayer's mark** works much like the Marked system, but it bestows the **blessing and curse of the dragon slain**, and these differ for each slayer [author, 2026-12-02, 2026-12-03].
+- **Each race has its own dragon slayers.** The **orcs have two**, since they fight on four fronts; every other race has **one**, for three fronts. That makes **six** in all. (You were first leaning towards three for the orcs.) [author, 2026-12-03]
+- **They keep the stalemate** [author, 2026-12-03]. A dragon slayer can win battles the way a Marked can. But sending yours out leaves your own land without one:
+  - if the Taurens send theirs against the Trolls, the Trolls must send theirs to counter;
+  - that leaves **both** open to the other neighbors.
+  
+  So slayers serve mostly as **defensive deterrents**. They're used far less than their owners would like, and the borders barely move. This, together with the green gems' endless breeding, is why the war is **eternal**.
+- **Where the slayer's mark comes from** [author, 2026-12-03]. No Archmages grant it. It comes **from the dragon itself**: dying, the dragon passes on its power, and with it a **curse**, its spite toward the one who killed it. That's why every slayer carries both.
+- Names are placeholder titles. **The curses are still under consideration** and will be worked out if this part is ever written.
+
+| Race | Title | Blessing (dragon part) | Curse |
+|---|---|---|---|
+| Orc | **Blademaster** | **Dragon claws**: the whole body becomes a living blade | *TBD* |
+| Orc | **Crusher** | **Dragon bones**: a barbarian with reinforced strength and durability who wields gigantic weapons to great effect | *TBD* |
+| Troll | **Shaman** | **Dragon soul**: magnifies spellcasting, and gives access to **dragon magic** | *TBD* |
+| Centaur | **Pegasus** | **Dragon wings**: speed and mobility like no other | *TBD* |
+| Tauren | *TBD* | Possibly **dragon senses, eyes or mind**: a powerful tauren who's also perceptive and fast *(unsure)* | *TBD* |
+| Dragon kin | *TBD* | *TBD* | *TBD* |
 
 - **Location**: on the **Dark isle**, **north of the Reverse Mountains** and **south of the black fog / River Styx** [author, 2026-12-02]. The Isle of Darkness crew crosses it.
 

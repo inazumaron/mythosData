@@ -23,7 +23,7 @@ Two rival cults threaten Hydoros in the 880s: one born of darkness, the other a 
   - Afterwards, members scatter into **underground tunnels**. White and Gray each track them. Gray follows because they seem to know something about **his symbol**.
   - **The diversion**: the Dark Cult orchestrated the **ambush on Mobile Corps II** at about the same time, so the forces that would have responded were away [Resolved H1].
   - **28/10 – 5/11**: Violet and Sophie find the base, in **Montefuera** for now, possibly to be rewritten as **Takht** [Resolved H5]. Rose is captured and rescued. The Guardians, Seraphim, Mobile Corps III and Gray raid the base.
-- **White's past.** Her village was burned by "bandits" with dark magic, part of a larger group. Whether that group was the Dark Cult or the Light Cult is **deliberately left ambiguous** [Resolved B5].
+- **White's past.** Her village was burned by the **Light Cult**, not the Dark Cult. She doesn't know who they were, only their **emblems** [Resolved O2, settling B5]. → `../characters/hydoros-era.md#white-slayer`
 
 ## The Followers of Light (the Light Cult)
 
@@ -31,7 +31,7 @@ Two rival cults threaten Hydoros in the 880s: one born of darkness, the other a 
 
 - **What it is.** A cult founded as a **sub-group of the Order of Light** that took a sinister turn. It has hundreds of members [WA].
 - **Leadership.** **Four leaders**, each with their own group and role [WA]: the **Four Pillars**, **Peace, Justice, Order and Faith** [ON:Characters].
-  - **Faith** manipulated White into attacking the Trio in 881 [WA]. Faith also wants war as "a great catalyst for the order, to prune away the nonbelievers" [ON:Plot].
+  - **Faith** is a **high-ranking priest of Luminism** who can **brainwash** to a degree, especially when the target doesn't expect it. He turned White against the Trio in 881 [WA; author, 2026-12-03]. Faith also wants war as "a great catalyst for the order, to prune away the nonbelievers" [ON:Plot].
 - **Infiltration.** Some members sit on the **royal court** [ON:Plot].
 - **The pre-attack crimes** (881) [ON:Plot]:
   - People go missing, including prisoners.

@@ -68,7 +68,7 @@ Born **864** (16). Female, 5'5", long blonde hair to the waist, porcelain skin. 
   - At the temple attack she confronts **Death**, and holds her off with Gray.
   - She helps freeze Red to save her.
   - Violet and she go undercover to find the Dark Cult base (882).
-  - She scores well in the school tournament but loses to a more experienced student. She's offered a candidacy for **Caster**, and declines it to seek a cure for Red.
+  - She scores well in the school tournament but loses to a more experienced student. ~~She's offered a candidacy for **Caster**~~. *(Seraphim titles aren't passed on, so this beat is being reconsidered [author, 2026-12-03].)* She dedicates herself to finding a cure for Red.
   - The **Light Cult abducts** her for her power. She resists by barricading herself in, and traps **Justice** in ice.
   - In the war arc she hunts the Four Pillars with Arthur, using **wind magic**.
 - **Arthur** ("Winterbloom") was a prodigy at the Guardian school before Green, and was later exiled. Through the 870s he **travelled the continent**: his ~874 letter's "beyond" means beyond Hydoros [ON:Characters; Resolved H8, J1]. He leaves the continent itself only **with Adav, after Sophie's rescue** [author plan; Resolved J1]. Later he's back: involved with the Light Cult issue, saving Rose from an assassination, and using **light magic** [ON:Plot]. Adav gave him a **signal scroll** for summoning help [Resolved H9].
@@ -99,13 +99,13 @@ Born **840** (40). Female, 5'10", silver eyes, raven-black hair usually in a pon
 
 *Real name TBD; formerly "Rhea", which now belongs to the Chakravira general* [Resolved D]. Born **837** (43). Female, 5'8", bright crimson eyes, short crimson hair. Lawful neutral [WA].
 
-- **Role.** The Seraphim's evocation and elemental specialist, its **tactician**, and its day-to-day manager. Teaches magic. **Co-founder** with Raven [WA].
+- **Role.** Mainly **logistics**: she **runs the school** and the day-to-day affairs, rather than serving as a bodyguard. She also happens to be a powerful mage [author, 2026-12-03]. Tactician and teacher of magic. **Co-founder** with Raven [WA].
 - **Magic.**
   - Molds mana into any element, from air to steel [WA].
   - Keeps a **constant mana field**: she senses everything within **5 m**, visible or not, including magic. She can project it **10×** further in one direction (about a minute to reshape), or sweep a 50 m radius in about 10 minutes [WA].
 - **History** [WA]:
   - Heir to a noble trading house; a joyless, top-of-the-class childhood.
-  - Lost in the eastern market city at 9, she was rescued by a **mercenary** who calmed her with dancing **orbs of light** and taught her the trick. She fell in love with magic.
+  - Lost in the eastern market city at 9, she was rescued by a **mercenary** who calmed her with dancing **orbs of light** and taught her the trick. She fell in love with magic. (The mercenary is a background character only [author, 2026-12-03].)
   - She studied magic across the continent on her parents' money, as long as she ran the business too. Later she handed the business to someone she trusted, and **Raven** hired her.
 - **882**: **critically wounded by Famine**. Green and Sophie preserve her (brain stabilized, body frozen). Green's master stabilizes her but can't cure her. Her state drives Green and Sophie [ON:Plot; ON:Characters].
 
@@ -119,19 +119,21 @@ Known only as **White**. Born **853** (27). Female, 5'5", bright grey eyes, whit
   - **Enhancement magic** is her mainstay; she also has light and healing magic.
   - Her instincts were honed in battle.
 - **Gear.** A tight leather suit with almost no armor, and a belt pouch [WA].
-- **History** [WA]:
-  - At 5, bandits burned her village outside the City of Eve and left her in her burning house.
-  - A mercenary band found her and took her in. She killed a bandit with a knife, and **shattered an axe with enhancement magic** by instinct.
-  - At 12 the band met the same bandits, who were wielding **dark magic**. The band won, but lost half its members and its leader, and broke up.
-  - She vowed to destroy that group. A man (implied: Michael) brought her into the Order.
-  - **Seraphim at 16 (869)**, handpicked by Raven [Resolved B7].
-  - **Whether her enemy was the Dark Cult or the Light Cult is deliberately ambiguous** [Resolved B5]. One version has the attackers in **white**, and she wears white so she won't forget [ON:Characters].
+- **History** (revised by the author; it replaces the WA version) [Resolved O2]:
+  - As a child, her village outside the City of Eve was burned by the **Light Cult**. She doesn't know who they were, but she **remembers their emblems**.
+  - She survived only because she was **knocked out under rubble**, so the cult never saw her. When she woke, the village had burned and its people were dead or missing.
+  - **Bandits** scavenging the ruins **nearly killed her**. A passing **mercenary band** saved her.
+  - She joined them **for revenge and strength**, and grew up doing mercenary work. *(The WA detail of her shattering an axe with enhancement magic by instinct can stay as an early sign of her talent.)*
+  - Later she was hired as **Michael Light's bodyguard**. He gradually **softened her** and earned her trust, and she left mercenary work for the Order.
+  - **Seraphim at 16 (869)**, handpicked by Raven [Resolved B7]. As Michael's guard she was likely already at his side before the Seraphim formed, which is when she defeated the assassin **Violet** (tentative).
+  - **She's still searching for revenge.** She wears **white** so she won't forget the attackers, who also wore white [ON:Characters].
+- **A "mini Adav"** [author, 2026-12-03]: home lost to fire, survived by chance, raised on revenge, and a prodigy in combat. Unlike Adav, she found someone (Michael) who softened her *before* the revenge was done.
 - **Achievements.** The youngest Seraphim at joining (tied with Green at 16); almost no failed missions [WA].
 - **Trauma.** She loses her composure against cultists, and is uneasy around fire [WA].
 - **Personality.** Dislikes fighting. Loves gardening, peaceful nights on rooftops, and small furry animals. Ignores attention [WA].
-- **881**: Faith manipulates her into attacking the Trio, and **Blue** stops her [WA].
+- **881**: **Faith**, a high-ranking priest of Luminism, **brainwashes** her into attacking the Trio, and **Blue** stops her [WA; author, 2026-12-03]. His control works best on those who don't expect it, and a Seraphim sworn to guard the highest office of the faith has no reason to suspect one of its senior priests.
 - **Arc.** Once her old enemy is dealt with, she feels aimless, so Black suggests the 885 voyage [ON:Characters].
-- **885**: voyage role **undecided**. (The old WA list had them on the Isle of Darkness team [Resolved K4].)
+- **885**: **likely joins the voyage** (crew TBD) [author, 2026-12-03].
 
 ### Violet Void
 
@@ -139,28 +141,28 @@ Born **850** (30). Female, 5'7", dark purple eyes, wild bright purple hair, tann
 
 - **Role.** Stealth, infiltration, impersonation [WA].
 - **Magic.** Her magic takes the form of **anything she imagines, but never physically**: illusions. She can change her voice and appearance. "Void", because she can be anyone or no one [WA].
-- **History** [WA]:
-  - An abandoned slum child raised by shady people. A thief, caught and jailed.
-  - The future **Order leader** found her and raised her in the temple. She kept running away, and he kept finding her.
-  - **Seraphim at 19 (869)**, alongside Black, Red and White.
+- **History** (revised by the author; it replaces the WA "raised in the temple" version) [author, 2026-12-03]:
+  - An abandoned slum child **raised by thieves, rogues and assassins**, or forced into that life to survive. Living behind **masks and lies** shaped both her personality and her illusion magic.
+  - *(Tentative)* She was sent to **assassinate Michael**, but **White beat her**. She was spared, and **Michael** helped her turn over a new leaf. He recruited her; he didn't raise her.
+  - **Seraphim at 19 (869)**, alongside Black, Red and White [WA; Resolved B7].
 - **Motto.** "Friends are those that have your back even without anything in it for them."
 - **882**: goes undercover in the Dark Cult and stays inside to keep them in place until the raid [WA].
-- **885**: voyage role **undecided**. (The old WA list had them on the Isle of Darkness team [Resolved K4].)
+- **885**: voyage role **undecided**. (The old WA list had her on the Isle of Darkness team [Resolved K4].)
 
 ### Blue Eye ("Moon")
 
-Born **833** (47). Female, 5'8", **blue and orange eyes** (Magical Eye, implied), long untidy dark blue hair, light tan. Chaotic neutral [WA].
+Born **850** (30) [Resolved O1]. Female, 5'8", **blue and orange eyes** (Magical Eye, implied), long untidy dark blue hair, light tan. Chaotic neutral [WA].
 
 - **Role.** The Seraphim's "eye": a veteran hunter and tracker with a **special crossbow**, adaptable to open fields, close quarters and darkness. Holds the **10 Bows** mark (**Eyes**: clairvoyance) [WA; ON:Martial].
 - **History** [WA]:
   - Raised in a hunting village south of Eve (Linginam or further south; deliberately ambiguous [Resolved G9]). The village held to survival of the fittest and the return of all life to the earth.
   - She mourned her parents' deaths at 12, which the village saw as weakness.
-  - She left at 16. At the Temple of Light she met Raven, who was then forming the Seraphim.
+  - She left at 16 (~866). About a year later, at the Temple of Light, she met Raven, who was then forming the Seraphim.
   - She declined at first, then sought out the **10 Bows** contest and slew a **griffin** alone over about 4 hours. She gained **clairvoyance**.
-  - She joined the Seraphim around **873**.
+  - She joined the Seraphim around **873**, at about 23.
 - **Habit.** Disappears now and then [WA].
 - **881**: saves the Trio from White [WA].
-- **885**: voyage role **undecided**. (The old WA list had them on the Isle of Darkness team [Resolved K4].)
+- **885**: **maybe** joins the voyage (crew TBD) [author, 2026-12-03].
 
 ### Green Healer ("Spring")
 

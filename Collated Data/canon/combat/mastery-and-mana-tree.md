@@ -45,9 +45,15 @@ A finer-grained definition of mastery. To be Marked, one must reach "the peak". 
 | **Tiphereth** | Harmony of the two pillars | Seeing internal and external energy as one fact of life with different qualities |
 | **Geburah** | Discipline, restraint, judgement | Committing to one path to maximize potential. **Changes the user's appearance** and opens advanced techniques |
 | **Chesed** | Acceptance, mercy, expansion | Openness to other forms shaping you; practising several styles |
-| **Binah** | Understanding, structure, form | Innate understanding of the form; using the **perfected advanced skills** |
-| **Chokmah** | Wisdom, inspiration | A spark of creativity: using surrounding mana **as an extension of oneself**, not just a battery |
-| *(Kether)* | — | *(not written; presumably the peak, i.e. Marked)* |
+| **Binah** | Understanding, structure, form | Innate understanding of the form; using the **perfected advanced skills**. **Reaching Binah is generally enough to be Marked** [author, 2026-12-03] |
+| **Chokmah** | Wisdom, inspiration | **Commanding outside mana as if it were your own**. Not merely absorbing it (that's Netzach), but making the world's mana *obey*. Mages can shape their *own* mana in many ways, but outside mana doesn't normally listen to them. Chokmah is **roughly a mage's equivalent of being Marked**, and a separate thing from the Archmage title [author, 2026-12-03] |
+| *(Kether)* | — | **Deliberately undefined** [author, 2026-12-03] |
+
+**The tree doesn't map one-to-one onto the Marked** [author, 2026-12-03]. Being Marked doesn't mean you've reached every node, and reaching every node doesn't make you Marked. Fighters typically reach mark-level at **Binah**, perfected craft. Mages reach their equivalent peak at **Chokmah**.
+
+**Nobody currently reaches Chokmah** [author, 2026-12-03]. Even the **Archmages**, the best in their fields, mostly sit on the **Geburah** path: they've mastered one specialty instead of spreading out. A **Chesed**-path Archmage would be rare. **Qip** may be the one exception, his level unknown.
+
+*Examples (interpretive):* **Adav's** energy absorption is **Netzach**: enduring the cost of taking in outside energy. It isn't Chokmah, since the energy feeds him rather than obeying him. **Linginam's Ugnawin**, which turns the environment's mana into fields, is a *cultural* reach toward Chokmah, and **Michael Light's** painless channelling of outside magic leans that way as well. Neither actually reaches it.
 
 ### Qliphoth: the corruptions
 

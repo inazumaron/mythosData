@@ -46,7 +46,7 @@ Answer any of these in chat (e.g. "A1: same world, Adav is ~600 years earlier").
 - [WA Hiro]: Hiro leads the **2nd**, and it's "commoners, previous bandits and criminals".
 - The timeline also calls Hiro's unit both "Mobile Corps II" and "Mobile Corps B".
 
-**⏸ B5. White's nemesis: Dark Cult or Light Cult?**
+**✅ B5. White's nemesis: Dark Cult or Light Cult?**
 - [WA]: her village was burned by bandits with dark magic, who were part of the **Dark Cult**.
 - [ON:Characters]: "White past… due to light cult". The attackers wore white, and she wears white to remember. She's left aimless "when white cult is dealt with".
 
@@ -192,7 +192,7 @@ Decided 2026-11-23. ✅ = answered, ⏸ = deliberately left open.
 
 **B4. Corps names.** Use **Mobile Corps II** (drop "B"). The composition of each group is set in G4.
 
-**⏸ B5. White's nemesis.** Kept deliberately ambiguous between the Dark Cult and the Light Cult. Decide later.
+**✅ B5. White's nemesis.** Kept deliberately ambiguous between the Dark Cult and the Light Cult. Decide later.
 
 **B6. Gray's origins.** His parents (Dark Shroud clan, hunted) left him at an orphanage to hide his existence, and he was presumed dead. His surname is TBD; "AshenChild" is a placeholder title only.
 
@@ -633,3 +633,31 @@ This affects H3 (who has which specialty). It's fine to leave until the story vi
 **✅ N2. Danu Talis's name.** "Danu Talis" as a combined name comes from Michael Scott's *Nicholas Flamel* novels, and Titania and Oberon from Shakespeare (Oberon from an older French romance). **"Danu"** itself is genuine Irish myth: the mother goddess of the **Tuatha Dé Danann**, the "people of Danu", later folklore's fairy folk (aos sí). Folklore alternatives for the island, if wanted: **Hy-Brasil** (a phantom island west of Ireland, seen once every seven years), **Tír na nÓg** (the land of youth) or **Mag Mell** (the plain of delight). Titania and Oberon are public domain and fine to keep.
 
 **N2 answer.** Renamed **Danu Talis → Tír na nÓg**. Its danger is enchantment: visitors lose track of time and purpose, like the Lotus-eaters. Time isn't literally twisted; you just stop noticing it passing (the Oisín legend).
+
+---
+
+## O. Seraphim (2026-12-03)
+
+**Recorded:**
+- Raven officially created the Seraphim. The current members are the first holders, and their titles come from their specialties, so they aren't passed on. There were five members until Green became the sixth (~879).
+- **Violet's backstory is revised**: raised by thieves and assassins. Tentatively, she was sent to kill Michael, beaten by White, spared and reformed.
+- **Michael** recruited Raven, White and Violet.
+- **Red** runs logistics and the school; she's a strong mage but not a bodyguard. The "Caster candidacy" for Sophie is being reconsidered.
+- Red's mercenary teacher is a background character only.
+- **Faith** is a senior Luminist priest who can brainwash.
+- **885**: Green goes; White likely, and maybe Blue.
+
+**✅ O1. Blue's timeline doesn't fit.** Blue was born **833**. Her WA backstory has her leave her village at **16** (~849), wander about a year, and meet Raven at the temple "in the midst of forming the Seraphims". But the Seraphim were founded in **869**, when Blue was ~36. After that come "two years" of wandering, a year hunting the 10 Bows contest (870–872 fits), and joining around 873. Options:
+- (a) Blue left her village much later in life, so drop the "at 16".
+- (b) Make her younger, e.g. born ~850, which puts her about 30 in 880.
+- (c) She met Raven as an established 30-something wanderer, and the "16" is just when she first left home.
+
+**✅ O2. White beating Violet.** If Violet's failed assassination of Michael is how she joined, it happens around **869**, the year both she (19) and White (16) became Seraphim. So a 16-year-old White beats a trained 19-year-old assassin. That fits White being the strongest fighter, but it's worth knowing the order: was White already guarding Michael before the Seraphim officially formed?
+
+**O answers:**
+- **O1.** Blue (Moon) is now born **850**, so she's 30 in 880. She left home at 16 (~866), met Raven around 867, won her 10 Bows mark in 870–872, and joined around 873. (Dates were originally picked at random, so expect more of these.)
+- **O2. White's revised backstory.**
+  - Her village was burned by the **Light Cult**. She doesn't know who they were, but remembers their emblems. **This settles B5.**
+  - She survived knocked out under rubble. Scavenging bandits nearly killed her, and mercenaries saved her.
+  - She grew up as a mercenary seeking revenge, then was hired as **Michael's bodyguard**. He softened her and won her trust.
+  - She's still seeking revenge. She's a "mini Adav".

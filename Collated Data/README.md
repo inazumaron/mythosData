@@ -15,7 +15,7 @@ canon/
   overview.md, timeline.md
   cosmology/   creation-and-collisions, tailed-beasts
   geography/   world-map (the whole world), continent (layout + renamed places), nations, outer-lands
-  magic/       mana-and-energy, casting, mystic-gems, tattras, singeun
+  magic/       mana-and-energy, casting, mystic-gems, tattras, singeun, legacy-framework (not canon)
   combat/      styles, marks, mastery-and-mana-tree
   factions/    order-of-light (incl. Guardians, Seraphim), cults (Dark + Light),
                mobile-corps, hassan-clans, archmages, minor-factions

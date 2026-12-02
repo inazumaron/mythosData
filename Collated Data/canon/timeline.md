@@ -41,7 +41,7 @@ Dates are in **CV**. World Anvil dates are shifted **−620** [Resolved A1/G1]. 
 | early war | **Ashan** earns the **lightning mark** by defeating an entire army alone to save a cornered squad. A light from the sky sears the mark onto him. | [Adav ch34, ch43] |
 | "2nd war" | Taphae takes **Rajdhar**, the territory near Ashan's later home. | [notes] |
 | ~50 years before Edward's generalship | The **righteous general**, a commoner appointed head general over the corrupt incumbent's line, holds a bridge against bandits sent by the ex-general's son. He fakes his death and retires as **Rho**, a lumberjack. **Edward** arrests his own father. | [ON:Plot History; Resolved B1] |
-| 833–864 | Births of the Hydoros-era cast (see `characters/`). | [WA −620] |
+| 837–864 | Births of the Hydoros-era cast (see `characters/`). | [WA −620] |
 | **850** | **Ashan's last battle.** He destroys a Taphae army and kills General **Jan Yeom**. Chakravira takes Cheongryeong, but not for long. Ashan gives his sword to **Garjan** and fakes his death. The war stalls. | [Adav Prologue; Resolved F2] |
 | ~851 | **Adav Vajra** is born. | [Adav ch1] |
 | ~855 | **Raka Vajra** is born. Ashan opens his mountain dojo. | [Adav ch9, notes] |
