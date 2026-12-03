@@ -31,7 +31,7 @@ Formed **7/12/880** when Gray answers a request for a rogue [WA]. The Trio's tim
   - The fight against White shows him his weakness.
   - **Training arc**: he explores a **newly found labyrinth with the Crimson Rose**, an A-rank party, and learns to fight properly [Resolved I4].
   - At the temple attack he holds off **Death** alongside Sophie [Resolved B2].
-  - He tracks the cultists, who recognize **his symbol**.
+  - He tracks the cultists, who recognize **his symbol**: the **Dark Shroud clan crest** engraved on the pendant left with him at the orphanage. Hassan runes resemble dark-magic runes [author, 2026-12-03].
   - After 882 he travels **east to Takht**, meets Zahra and Kasra, and learns his past from **Hassan**, who trains him in the Dark Shroud arts.
   - He beats and spares the **ex-Dagger 4**.
   - He stumbles into **Raka's restaurant**, where the chef says his brother (Adav) is the strongest he knows.
@@ -190,7 +190,9 @@ Born **863** (17). Female, 5'1", bright blue eyes with a **green cross pattern**
 
 Born **860** (20). Female, 5'6", bright blue eyes, light blue hair. Chaotic good [WA].
 
-- **Role.** The princess. Beautiful, clever and reserved [WA].
+- **Role.** The princess. Beautiful, clever and reserved [WA]. A **direct descendant of Adam**, the first hero and Hydoros's first king [author, 2026-12-03].
+- **The heir** [author, 2026-12-03]. She's the **immediate heir**, with a **much younger brother**. She'd rather **research**, and learns to rule alongside it. Part of her hopes her brother will take the throne; part of her knows it'll be her, and wants to **enjoy her freedom while she can**.
+- **885**: she qualifies for Hydoros's voyage under her father's strict criteria, **against his wishes** [author, 2026-12-03].
 - **Skills.**
   - Rapier, fighting "like water"; a good short-bow archer. **Not a mark holder** [WA; Resolved G5].
   - Herbs and medicinal alchemy; a fast language learner; good at reading body language and negotiating [WA].
@@ -212,6 +214,8 @@ Born name **Lucio Darkstar**. Male, 6', dark red eyes, sleek raven-black hair, p
   - A pressured noble heir. His parents died of a **magical illness** when he was 16, and he grew the family fortune.
   - He mastered converting life into magic and back. He founded the Dark Cult at 20, and won enough favor with the people to earn a court seat.
 - **Clarent.** He is the one who can wield it [Resolved H6].
+- **Two faces** [author, 2026-12-03]. By day he's the **responsible, highly competent Lucius of the royal council**. In secret he leads the Dark Cult.
+- **What he believes.** He sees himself as **humanity's savior**: arming humankind against the coming collision by spreading dark magic, and using the Light Cult's victims as stepping stones to destroy the Light Cult hidden inside Luminism. He accepts the atrocities, anarchy and deaths along the way as necessary sacrifices. → `../factions/cults.md`
 - **885**: heads to the **Isle of Light** with Clarent, deliberately [Resolved H6, K4].
 
 ### Michael Light

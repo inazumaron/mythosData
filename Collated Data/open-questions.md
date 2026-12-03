@@ -661,3 +661,57 @@ This affects H3 (who has which specialty). It's fine to leave until the story vi
   - She survived knocked out under rubble. Scavenging bandits nearly killed her, and mercenaries saved her.
   - She grew up as a mercenary seeking revenge, then was hired as **Michael's bodyguard**. He softened her and won her trust.
   - She's still seeking revenge. She's a "mini Adav".
+
+---
+
+## Topics queued to flesh out (from 2026-12-03)
+
+- ✅ (done 2026-12-03) **Takht and the Dark Shroud.** Why the Shadow Stalkers wiped out Gray's clan; Hassan, Kasra and Zahra; Takht's look and rule; Gray's symbol and why the Dark Cult knows it.
+- ✅ (done 2026-12-03) **The King of Hydoros and the royal court.** The unnamed king; what he knows about the cult leader, the Archmage priest and the Light Cult plants in his court; the Royalblood line; Hydoros's relations with its neighbors.
+
+## P. Dark Cult (2026-12-03)
+
+**✅ P1. How does Lucius know about the collision?** He's preparing humanity for it. Does he know through the **Archmages** (he's one of them, and Qip runs them), through the **watchtower countdown**, or some other way? And does the Light Cult know too?
+
+**P1 answer.** Lucius learned of the collision through the **878 tower investigation** with **Rose, Green (Spring)** and others. They found a countdown of ever-changing ancient symbols in raw magic, readable properly only by Green, ending in ~10 years if translated right. **Adam was the first king of Hydoros.** His legend is a popular, heavily altered children's story, taken as myth and most popular in Hydoros. It credits him with the towers and the Ice Tower, which is why the countdown was linked to the collision.
+- *For the King topic:* if Adam was Hydoros's first king, are the **Royalblood** line (Rose's family) his descendants?
+- *Note:* Green was ~15 in 878, before she joined the Seraphim (~879). The investigation may be part of why she was chosen.
+- **Answered:** yes. The royal family (Rose included) are **direct descendants of Adam**. He had a wife and several children (number undecided), then **disappeared**; there's no tomb, so his fate is a mystery.
+
+## Q. Adam's disappearance (2026-12-03)
+
+**Recorded:** Nadia saved Adam in the Giant Forest, and he promised to return. A hidden condition of his deal with the Light god took his memories of her. He returned and became the first king of Eve/Hydoros, with a wife and children, keeping only a lingering feeling and a fixation on water. Something made him remember, and he left to find her. His fate is unknown.
+
+**Q1. What made him remember?** (Left open by the author.)
+
+**Q2. The Ice Tower and water.** He raised the Ice Tower, a spire of **frozen water**, as a show of power. Was that, unknowingly, part of his "odd fixation on water"? Is the tower's slow melting tied to him, or to Nadia, in any way?
+
+## R. The King of Hydoros (2026-12-03)
+
+**Recorded:**
+- **The King** (name and age TBD) is kind and well-meaning but relies on advisors and trusting nobles, so he holds little real control. His council is heavily infiltrated by the Light Cult, and reports reach him altered. He doesn't know the Light Cult exists.
+- He knows the 878 countdown and only hopes it isn't the collision, so he strengthens defenses.
+- **Rose** is heir and has a much younger brother. She'd rather research, and wants to enjoy her freedom while she can.
+- The **royal trait** is blue eyes, with a tendency toward water style or magic. Adam was an ordinary human.
+- The **Archmages** never meet; they communicate through leylines maintained by Qip. The **Nine-Tails** is forgotten knowledge.
+- The **war** is Hydoros and allies against Takht and allies.
+- For **885**, Hydoros sends its own group under strict criteria, and Rose qualifies against the King's wishes.
+- The king who appointed the righteous general was likely his father.
+
+**✅ R1. Is the royal blue distinctive?** Many non-royals have blue eyes in WA: Sophie, Green and Hiro. Ren has blue eyes, but he *is* a royal branch. Is the royal blue a recognisable shade or pattern, or just common blue that happens to run in the family?
+
+**✅ R2. Gray in a war against Takht.** Gray's homeland is Takht, and in the Light Cult saga he goes there to learn his past. Then Hydoros goes to war with Takht. Which side is Gray on, emotionally and actually? *(This may belong with the queued Takht topic.)*
+
+**R answers:**
+- **R1.** Yes: the royal eyes are a distinctive **crystal blue**, likely a trace of how Adam's journey changed him.
+- **R2.** Gray fights on **Hydoros's side**. The war happens because, once the Light Cult is flushed out of Hydoros, it uses its existing hold on **Takht** to control Takht's leaders into war.
+
+## S. Takht and the Dark Shroud (2026-12-03)
+
+**Recorded:**
+- **Takht**: a desert land with lively markets (inspired by *Assassin's Creed*, *Prince of Persia* and *Aladdin*). A central leader rules over noble clans, each with its own Hassan clan in service.
+- **Chakravira** is likely Hydoros's ally. The Chakravira–Takht border is the battlefield.
+- **The Dark Shroud** fell because the house it served lost a political dispute and was eliminated; its loyal Hassans were wiped out to prevent treason.
+- **Gray's symbol** is the Dark Shroud crest on his orphanage pendant. Hassan bloodline magic shares blood-fueled roots with dark magic, so its runes resemble dark-magic runes, which is why the Dark Cult recognizes the crest.
+- **The Hassan clans** mostly stay out of the war, guarding their territories. The Shadow Stalkers and Reaping Crows only fight the strike squad because it entered their turf.
+- **Kasra and Zahra**: nothing more decided yet.

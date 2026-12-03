@@ -31,7 +31,7 @@ Dates are in **CV**. World Anvil dates are shifted **−620** [Resolved A1/G1]. 
 | ~505 | Adam writes the record of the **Tailed Beasts**. | [WA; Resolved A3] |
 | ~500s | Adam meets **both gods** and survives. Excalibur and Clarent are born. He **convinces the gods to hold the 2nd collision on the far side of the world**, away from humanity. | [Resolved K1, K3] |
 | ~500s | Somewhere on his journey, Adam befriends the **Nine-Tails**, a giant fox he rides and whose energy he can borrow. He brings it to the continent and puts it to **sleep underground** to keep it safe. Its presence deters creatures, and **its nine tails become the foundation of the leylines**. The continent's **9 (10) major locations** are founded on them. | [Resolved K4] |
-| after ~505 | **Adam returns**: the **first human to travel the world and survive**. He's greatly changed and brings many companions of many kinds. To humans he seems almost a god. Using the **Nine-Tails' unlimited energy**, he raises the **Ice Tower** as a show of power and brings **temporary peace** to warring humanity. Clarent later disappears or is hidden. | [WA; ON:General; Resolved C7, G11, K3] |
+| after ~505 | **Adam returns** and becomes the **first king of Hydoros**. He has a wife and children, the ancestors of today's royal family, then **disappears**, leaving no tomb [author, 2026-12-03]: the **first human to travel the world and survive**. He's greatly changed and brings many companions of many kinds. To humans he seems almost a god. Using the **Nine-Tails' unlimited energy**, he raises the **Ice Tower** as a show of power and brings **temporary peace** to warring humanity. Clarent later disappears or is hidden. | [WA; ON:General; Resolved C7, G11, K3] |
 
 ## Before the Adav story
 
@@ -72,7 +72,7 @@ Dates are in **CV**. World Anvil dates are shifted **−620** [Resolved A1/G1]. 
 | 872 | Michael (27) becomes an **Archmage**. | [WA] |
 | ~873 | Blue joins the Seraphim. | [WA: "7 years" before 880] |
 | later | **Green** joins the Seraphim at 16. | [WA; Resolved B7] |
-| 878 | Researchers find the **old watchtower in the far south** (WA: Miros) has come alive. It shows a **countdown ending in ~10 years** (~888). | [WA] |
+| 878 | **The tower investigation.** Strange occurrences at an **old tower** (WA: the watchtower in the far south) draw an investigation by **Rose, Lucius, Green (Spring)** and others. They find a **countdown** in an **ever-changing set of ancient symbols** inscribed in **raw magic**. Only **Green**, with her magical eye, can read it properly. If the translation is right, it ends in **~10 years** (~888). Through the Adam legend, which credits him with the towers and the Ice Tower, it's taken to point to the **collision**. | [WA; author, 2026-12-03] |
 | **880**, 7/12 | **The Trio forms.** Gray answers a request and meets **Shou** and **Sophie**. | [WA] |
 | 881, 15/1 | **Dregs from the past.** Dungeons spike in danger. Gray faces his past and finds the underground market. | [WA] |
 | 881, 7/2 | **Trio vs White.** Faith manipulates White into attacking the Trio, and Blue saves them. | [WA] |

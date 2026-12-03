@@ -9,6 +9,7 @@
   - Any Archmage who causes imbalance on the continent is **put to death by the others**.
   - A mage who shows greater potential can **replace** an Archmage, if the newcomer consents [WA].
 - **Authority.** Self-proclaimed [WA].
+- **How they talk** [author, 2026-12-03]. They **never meet face to face**, and are discouraged from doing so. They communicate through the **leylines**, a channel **Qip** maintains. Their identities are secret even from one another.
 - **Their level on the Mana Tree** [author, 2026-12-03]. Mostly **Geburah**-path specialists: mastery of one field. **None reach Chokmah**, the mage's peak of commanding outside mana, except possibly **Qip**. → `../combat/mastery-and-mana-tree.md`
 
 ## Fields

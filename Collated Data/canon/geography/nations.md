@@ -13,7 +13,32 @@
   - A spire of ice at the heart of the capital, about **100 m** tall, melting far more slowly than normal ice. Said to have been twice that height hundreds of years ago [ON:Locations].
   - Formed by the **first hero**, Adam, on his return, using the **Nine-Tails' unlimited energy**. It was a **show of power** to force peace on warring humanity [WA; Resolved K3].
   - Seen from afar as "a large tower of ice" [Adav ch43].
+- **Founder.** **Adam**, the first hero, became Hydoros's **first king** [author, 2026-12-03].
+  - He had **a wife and several children** (the number is undecided). The **royal family**, including **Rose**, are his **direct descendants**.
+  - At some point he **disappeared**. There's **no tomb or coffin** for him anywhere, so what became of him is a mystery.
+  - **Why he vanished** (known only to the author, not to anyone in the world) [author, 2026-12-03]:
+    1. In the **Giant Forest**, the water sprite **Nadia** saved his life. He fell for her, and left only because he had to save his home, **promising to return**.
+    2. While **negotiating with the God of Light and Order**, a hidden condition took effect, perhaps a test of his will to see whether he would change. He **lost precious memories**, among them **Nadia and his promise**. He may only have learned the cost at the end of the deal.
+    3. His only companions then, the **elf twins**, had heard little about her and nothing of the promise, so no one could remind him.
+    4. He returned, saved humanity and became the **first king of Eve** (later Hydoros). He **settled happily**, with only a lingering sense of something forgotten, and an **odd fixation on water**.
+    5. **Something finally made him remember** (what it was is undecided). It was a painful choice, but he **left again** to find Nadia, beyond the continent.
+    6. What became of him, **no one knows**. To the rest of humanity, he simply disappeared.
+- **The Adam legend** [author, 2026-12-03]:
+  - It's a **popular children's story**, much more popular in Hydoros than elsewhere. It's heavily altered from the truth, and **taken as myth**, not history.
+  - It tells of the first king who travelled the world to stop it ending. It explains the **Ice Tower**, which no one today can imagine creating.
+  - It credits Adam with the **ancient towers**, though their meaning has long been forgotten. That's why the 878 countdown found in a tower was read as pointing to the **collision**.
 - **Government.** A monarchy: one king plus a council, with power delegated to nobles over smaller areas [WA]. The royal family is **Royalblood** (Princess Rose) [WA]. A **royal court** includes Lucius Darkstar, Michael Light and Edward Ironshield [ON:Characters].
+- **The King** (name and age TBD) [author, 2026-12-03]:
+  - **Who he is.** **Kind** and well-meaning, and he wants to rule properly. But he **relies on his advisors**, and **trusts the nobles** to run their own regions, so in practice he deals only with the broadest matters, and has little real control even there.
+  - **Captured by his court.** Many of his council are **Light Cult members**, which makes him an easy tool for them. **He doesn't know the Light Cult exists.** Reports reach him already altered: the missing are "dead of disease", "quarantined", "detained", or victims of bandits and creatures.
+  - **What he knows.** He knows about the **878 countdown**. Because it's cryptic, he can only *hope* it isn't the collision, and he works to **strengthen defenses**. He knows nothing of the Archmages or of the Nine-Tails.
+  - **Family.** His heir is **Rose**. She has a **much younger brother**. *(Ren Silvershot comes from a branch family.)*
+  - **His father** was likely the king who appointed the commoner **righteous general** (Shou's father, later Rho) over the corrupt incumbent's line.
+- **The royal bloodline** [author, 2026-12-03]. Adam's descendants share a **distinctive crystal-blue eye color**, recognizable on sight. It's likely a trace of how his journey changed him. It gives no real power beyond a **tendency toward water style or magic**. Adam was an ordinary human in the end, and married an ordinary wife.
+- **Hidden history** [author, 2026-12-03]. Nobody now remembers the **Nine-Tails** beneath the continent. People assume the **leylines were always there**; the truth survives only in ancient books, likely lost or destroyed.
+- **Foreign relations** [author, 2026-12-03]. In the Light Cult saga's war, it's **Hydoros and its allies against Takht and its allies**. The allies on each side are TBD.
+  - **Why the war happens.** Once the **Light Cult is flushed out of Hydoros**, it falls back on the control it had already been building in **Takht**, and **steers Takht's leaders into war**. → `../factions/cults.md`
+- **The 885 voyage** [author, 2026-12-03]. Hydoros, believing the Adam legend by then, sends **its own group** to stop the end of the world. Because the journey is so dangerous, the King sets **extremely strict criteria** for joining. **Rose meets them anyway, against his wishes.**
 - **Military.** A head general and generals: Edward Ironshield, Ren Silvershot, Hiro Whiteflash, Haru Swiftfeet, Nick, Bison and Newgate [ON:Characters]. → `../factions/mobile-corps.md`
 - **Dress.** Commoners wear wool or linen tunics and trousers, or simple ankle-length dresses. Nobles wear silk and velvet, with cloaks and accessories [ON:Locations].
 - **Technology.**
@@ -134,6 +159,10 @@ Name *TBD* (World Anvil: Arthos, the "Frozen Prison"; also Granos) [Resolved D].
 ## Takht
 
 **Takht**, at **E**. Persian basis [ON:Locations; Resolved D, G10].
+
+- **Look and feel** [author, 2026-12-03]: **desert land** and **lively markets**, in the spirit of *Assassin's Creed* (the first game), *Prince of Persia* and *Aladdin*. Its old WA name described a **market city where legal and illegal goods are sold** [WA].
+- **Rule** [author, 2026-12-03]: a **central leader** over **many noble clans**, each with its own **Hassan clan** in service. → `../factions/hassan-clans.md`
+- **Neighbors** [author, 2026-12-03]: **Chakravira** lies between Takht and Hydoros. In the Light Cult war, Chakravira is likely **Hydoros's ally**, and the **border between Chakravira and Takht** becomes the battlefield.
 
 - **Gray's homeland**, where he returns in the Light Cult saga [Resolved G10].
 - **Singularity: bloodline magic, the Hassan clans** [ON:Locations; Resolved G12]. → `../factions/hassan-clans.md`

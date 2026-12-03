@@ -23,7 +23,7 @@ The OneNote version is canon [Resolved C5]. The names are folklore-based placeho
 - **Its presence deters** most creatures from approaching the continent.
 - **Its nine tails are the foundation of the leylines.** The continent's **9 (10) major locations** were founded on them. → `../society/architects-and-leylines.md`
 - Adam raised the **Ice Tower** with its energy. → `../geography/nations.md#hydoros`
-- Its old WA entry ("location unknown") reflects what the public knows. The truth is known to few (implied).
+- **Forgotten** [author, 2026-12-03]. People assume the leylines were always there. The Nine-Tails survives only in ancient books, likely lost or destroyed.
 
 ## Notes
 

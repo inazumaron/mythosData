@@ -50,6 +50,7 @@ The wills of light and darkness from the myth exist as **gods**, on **opposite s
 - **Humans are twilight creatures**: a mix of both, fragile because the two clash inside them [ON:Plot]. In the world's terms, being human means holding **small doses of both** gods' principles. Neither god is "on humanity's side" by nature (implied).
 - **Luminism** grew out of Adam's stories of the Light god, together with Yggdrasil being faintly visible from the continent. Its "never-changing purity" is the Light god's order seen as a virtue [Resolved K1; ON:General]. → `../society/religions.md`
 - **Excalibur** was born when Adam met the Light god. → `../items/legendary-swords.md`
+- **The Light god's price.** Adam's deal carried a hidden condition, perhaps a test of whether he would change: he **lost precious memories**, including his love **Nadia** and his promise to return to her [author, 2026-12-03]. → `../geography/nations.md#hydoros`
 
 ## The other powers: Space and Time [author, 2026-12-02]
 

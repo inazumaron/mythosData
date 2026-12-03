@@ -37,7 +37,7 @@ The "alpha" races of the outside world, one ruling each diagonal corner. They're
 
 - **Griffin**: a lion with an eagle's head and wings. Blue slew one in her 10 Bows trial, and it withered into a bird [WA].
 - **Forest titans**: as tall as the giant trees. One carried Adam's party [WA].
-- **Water sprites**: bound to their ponds; they share a language with the wood elves. **Nadia** is one [WA].
+- **Water sprites**: bound to their ponds; they share a language with the wood elves [WA]. **Nadia**, of the Giant Forest, saved **Adam's** life and became his first love. He promised to return, lost the memory in his deal with the Light god, remembered decades later, and left Hydoros to find her. Whether he did is unknown [author, 2026-12-03].
 - **Wood elves**: live on the Giant Forest treetops. Lifespan 100+ years [WA].
 - **Two elf peoples** [Resolved K5]: **wood elves** in the Giant Forest, and **high elves** in Alfheim. Both names are still under consideration.
 - **Elves on the continent** [Resolved K4, K5]: Adam's elf companions eventually went home, but they left **sparse descendants** on the continent. One is **Qip the Ancient**, a quarter elf and the **Head Archmage**.
