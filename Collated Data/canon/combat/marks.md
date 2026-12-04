@@ -34,11 +34,12 @@ Holders around 880 CV:
 | **Adav Vajra** ("Coldlight", placeholder) | Lightning Sword | 100% North | Marked in 866 after killing Taegun [Adav ch43; Resolved B8, F5] |
 | **Aegir** ("Bladeflow", placeholder) | Water Sword | 80% South, 20% West | **Warden of the northern prison** [Resolved G7] |
 | **Hiro Whiteflash** | Wind Sword | 50% North, 50% Central | General of Mobile Corps II |
-| **Mayari Moonrose** | Moon Sword | 100% South | |
-| **Hanan Wildfire** | Sun Sword | 50% North, 50% East | |
+| **Mayari Moonrose** | Moon Sword | 100% South | **Leader of the Buwan** (Linginam). Taught from childhood a **generations-refined** moon style on a **water-style** base, with a **long, curved, moon-like sword**, alongside politics and education. Marked after surviving the **Moon Dome** gauntlet [author, 2026-12-04] |
+| **Hanan Wildfire** | Sun Sword | 50% North, 50% East | **Leader of the Araw** (Linginam). **Self-made**: left in the woods as a child to die or come back stronger. She has razor-sharp senses and fights like a beast. She **developed her own style from fire style**, which evolved into Sun style. **Sun style is likely her own creation**, discovered by learning to fight *like* beasts and *against* them. Moon style, by contrast, was built over generations [author, 2026-12-04] |
 | **Jack Ironpiercer** | Iron Sword | 100% East | |
 | **Mary Anne Wolfsbane** | Poison Sword | 100% East | [ON:Characters; Resolved H4] |
 
+- **Sun and Moon**: Hanan and Mayari are rival tribe leaders in Linginam. They spar constantly without a decisive winner, and each envies the other's life. → `../geography/nations.md#linginam`
 - **Root-style shorthand**: NSS, SSS, ESS, WSS, CSS = North / South / East / West / Central Sword Style [Resolved H4].
 - **Former holders**:
   - **Ashan Vajra** held the lightning mark until his death in 865 [Adav].

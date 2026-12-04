@@ -715,3 +715,26 @@ This affects H3 (who has which specialty). It's fine to leave until the story vi
 - **Gray's symbol** is the Dark Shroud crest on his orphanage pendant. Hassan bloodline magic shares blood-fueled roots with dark magic, so its runes resemble dark-magic runes, which is why the Dark Cult recognizes the crest.
 - **The Hassan clans** mostly stay out of the war, guarding their territories. The Shadow Stalkers and Reaping Crows only fight the strike squad because it entered their turf.
 - **Kasra and Zahra**: nothing more decided yet.
+
+## T. Linginam (2026-12-04)
+
+**Recorded:**
+- Linginam is a confederation of many tribes. Five are the largest, each with its own economic specialty, so they coexist fairly peacefully. It's low-tech by choice, because Ugnawin demands harmony with nature.
+- **Gubat**: logging, sped up with Ugnawin; skilled woodcrafters.
+- **Araw** (Hanan Wildfire) and **Buwan** (Mayari Moonrose) are the two strongest fighting forces. Their leaders are both Marked rivals who envy each other.
+- The **Moon Dome**: on full-moon nights, past masters reappear for a gauntlet that grows harder every generation.
+- Linginam **may or may not join the war**, and its leaders won't. **Taphae** might ally with Takht.
+
+**✅ T1. Which moon?** The world has **two moons** [Adav ch3]. Does the Moon Dome wake when one particular moon is full, or only when both are?
+
+**✅ T2. Do the two styles have an origin pairing?** Sun style grew from fire, and Moon style from water. Is there a shared story, like an ancient pair of founders, or two halves of one technique?
+
+**T answers:**
+- **T1. Two moons.** **The Moon** is close and fast, and it's the one whose full phase wakes the Moon Dome. **Moon2** (placeholder name) is far away and appears nearly stationary, moving with the planet's rotation. They keep each other roughly stable: the Moon would fall alone, and Moon2 would drift away without the Moon's pull.
+- **T2.** Moon style was built over **generations**. Sun style is likely **Hanan's own**, self-discovered by fighting like beasts and against them.
+
+**T3. Consequences of a near-stationary moon** (optional, for flavor):
+- A moon that hangs fixed in the sky is **always visible from one half of the world and never from the other**. Is the continent under Moon2, or on the side that never sees it? Either would shape cultures, calendars and navigation, and might mean the Light and Dark isles differ in what they see.
+- A **close, fast moon** means **strong, rapid tides** and **frequent eclipses**. That would matter to fishing coasts, Atlantis's waters, and Solarity's cycle-watching seers.
+- Moon2 needs a name eventually.
+- **Moon names (2026-12-04):** **Diana** is the close, fast moon (the Moon Dome's). **Selene** is the distant, near-stationary one.

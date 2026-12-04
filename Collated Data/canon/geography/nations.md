@@ -78,16 +78,28 @@ Name *TBD* (World Anvil: Arthos, the "Frozen Prison"; also Granos) [Resolved D].
 **Linginam Confederation**, in the **south** [Resolved F7]. Filipino naming [ON:Locations].
 
 - **Land.** Two seasons, hot and rainy. Thick jungle with trees averaging **10 m+**. Large lakes and rough terrain. **Five** human settlements [ON:Locations].
-- **Tribes** [ON:Locations]:
-  - **Araw**: red and orange, lively.
-  - **Buwan**: blue and black, traditionalist, worships the moon.
+- **A confederation of many tribes** [author, 2026-12-04]. Five are the largest and most powerful. Each has a **different economic specialty**, which lets them coexist **fairly peacefully**, and each uses **Ugnawin** to its advantage.
+- **Low-tech by choice** [author, 2026-12-04]. Ugnawin demands **deep respect and harmony with nature**, so Linginam is less technologically advanced: **dirt roads**, little masonry or stone, mostly **wooden structures built alongside the trees**. That has its strengths and weaknesses. Nearly everyone is at least a **decent hunter**.
+- **The five great tribes** [ON:Locations; author, 2026-12-04]:
+  - **Gubat**: the largest tribe, controlling much of the forest. Its economy is **logging**, and it uses Ugnawin to **speed tree growth** so felled trees are always replaced. Excellent **woodcrafters** and hunters.
+  - **Araw**: red and orange, lively. One of the two **strongest fighting forces**, led by the Marked **Hanan Wildfire**. Its Ugnawin is likely a field of **rising heat and battle fervor** *(to be decided)*.
+  - **Buwan**: blue and black, traditionalist, worships the moon. The other **strongest fighting force**, led by the Marked **Mayari Moonrose**. Keeper of the **Moon Dome**. Its Ugnawin is likely the opposite of Araw's: a **calming field** that **quenches intent and power** *(to be decided)*.
   - **Gamgam**: grey, scattered, semi-nomadic hunters.
   - **Banggi**: black and yellow, nocturnal hunters.
-  - **Gubat**: the largest tribe, and the region's main source of wood.
+  - *(Araw means "sun" and Buwan "moon" in Filipino, matching their leaders' Sun and Moon styles.)*
+- **The Moon Dome** [author, 2026-12-04]. **Sacred ground** of the Buwan.
+  - On nights when **Diana** (the close, fast moon, not the near-stationary Selene) is **full**, ancient magic wakes and **the fighters who once fought there reappear** in its arena [author, 2026-12-04].
+  - Each new leader must run the **gauntlet**: defeat each past master in turn, or at least not fall, to be recognized as the strongest.
+  - Others may try, but the images are so strong that very few survive.
+  - Those who do return are tested again and again against powerful opponents. Each generation gets stronger, and so does the gauntlet.
+  - That's how **Mayari**, a prodigy who passed it, earned her mark.
+- **The great rivalry** [author, 2026-12-04]. Araw and Buwan are rivals, and their leaders, both Marked and both called "the strongest", **spar constantly**, with neither winning decisively. **Each envies the other.**
+  - **Hanan** envies Mayari's **competence**: a powerful fighter who is also educated, and can do more as a leader.
+  - **Mayari** envies Hanan's **freedom**: bound only by her mark, and otherwise living as she pleases, free of responsibility.
+- **In the Hydoros–Takht war** [author, 2026-12-04]. Linginam isn't closely tied to either side and **may or may not join**. If it does, **neither leader will appear**. **Taphae**, to its east, is a possible ally of Takht.
 - **Culture.**
   - Clothing is loose linen and cotton, patterned in green and brown, with tribal symbols and colors. Hunters add hide and leather armor [ON:Locations].
   - Buildings are wood and cloth, with treehouses joined by bridges. A great hall at each village center is used for tribal gatherings [ON:Locations].
-  - Notable site: the **Moon Dome** [ON:Locations].
   - Linginam has its **own language and script** [Adav ch30].
 - **Hunters and archers.** WA's "Suthen" region is dense forest that produces the best hunters and archers. Authority there comes from skill as well as leadership [WA; Resolved G9]. **Haru Swiftfeet** is from here [Resolved G9].
 - **Singularity: Ugnawin (magic fields).** Living close to the land, the locals' mana integrates with the environment's. They draw on natural features to amplify area effects: raising heat or pressure, thinning the air, even partly **suppressing magic**. Each tribe's constitution favors different effects [ON:Locations].

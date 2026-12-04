@@ -75,7 +75,10 @@ Together these suggest a ring of **ancient towers** around the continent (implie
 - **Higashiro** has four seasons and vast plains [ON:Locations].
 - **Taphae's** western edge is an eroded mountain range too far from the leylines to support settlements. Its southeast coast supports fishing [ON:Locations].
 - The **north** is snow and blizzards [WA].
-- The night sky has **two moons** [Adav ch3].
+- The night sky has **two moons** [Adav ch3; author, 2026-12-04]:
+  - **Diana**: **closer and fast**, crossing the sky. This is the moon of the Moon Dome and the Buwan's worship [author, 2026-12-04].
+  - **Selene**: **farther away**, and it seems **almost stationary** from the ground, moving with the planet's rotation.
+  - **How they stay up** (author's handwave): Diana moves too slowly to hold a stable orbit by itself, and would fall without Selene's pull. Selene drifts away from its orbit, and is pulled back each time Diana passes. Together they make a **roughly stable pair**.
 
 ## Leylines
 
