@@ -738,3 +738,22 @@ This affects H3 (who has which specialty). It's fine to leave until the story vi
 - A **close, fast moon** means **strong, rapid tides** and **frequent eclipses**. That would matter to fishing coasts, Atlantis's waters, and Solarity's cycle-watching seers.
 - Moon2 needs a name eventually.
 - **Moon names (2026-12-04):** **Diana** is the close, fast moon (the Moon Dome's). **Selene** is the distant, near-stationary one.
+
+## U. The Winterbloom family (2026-12-04)
+
+**Recorded:**
+- The Winterbloom parents are devout Light Cult members.
+- Arthur was born with **one** magical eye and became a church-tipped prodigy. Introduced to the cult's doctrine, he was horrified. He secretly countered Faith's manipulation and played along, then broke cover to save lives. The cult branded him a heretic and exiled him, and hunts him.
+- The parents blame Arthur's "specialness". The cult blamed *them*, so they made Sophie hide her identical eyes ("just another ordinary child").
+- Sophie and Arthur have similar mana because they're siblings.
+
+**✅ U1. How old is Arthur, and when was he exiled?** Notes say he was exiled "around the same year" Green entered the Guardian school (~877–879), yet he was already travelling and writing to Sophie by ~874. Which comes first? Perhaps he left home earlier (~872–874), and the formal heretic branding came later.
+
+**⏸ U2. The event that broke his cover.** What was it: a harvest raid, a planned sacrifice? Could it be connected to anyone in the cast, such as White's village, Red, or a prison transfer?
+
+**✅ U3. The parents in the abduction.** In the Light Cult saga Sophie is lured by an invitation and drugged in a room "to her parents' telling". Are her parents knowingly handing her over this time, the way they once hoped Arthur would rise?
+
+**U answers:**
+- **U1.** Arthur was exiled as a heretic while at the Guardian school (~874), and left it then, around when Green arrived. He wrote to Sophie at that point, or slightly before in anticipation; that's her 10th-birthday letter.
+- **U2.** Left open as a thread that could tie into another character's story. It isn't White's village, where the cult succeeded.
+- **U3.** Sophie's **parents deliver her to the cult**: she must join, or have her eyes harvested. It's their way to clear their name over Arthur and gain prestige. Arthur learns too late, but sends help discreetly through Izzy, with Adav as backup.

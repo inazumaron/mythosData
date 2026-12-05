@@ -59,7 +59,9 @@ Born **862** (18). Male, red eyes, short neat red hair [WA].
 
 Born **864** (16). Female, 5'5", long blonde hair to the waist, porcelain skin. Bright blue eyes with a **clover-shaped orange pattern**: a **Magical Eye** [WA].
 
-- **Family.** Second child of a strict religious family. Her elder brother, **Arthur**, ran off to explore. His gifts of books and souvenirs fed her longing for the outside world. His last letter (on her 10th birthday) said he was heading beyond the continent [WA; ON:Characters].
+- **Family.** Second child of a strict religious family. Her elder brother, **Arthur**, left home. As far as she knew, he went off to explore. His gifts of books and souvenirs fed her longing for the outside world. His last letter (on her 10th birthday) said he was heading beyond Hydoros [WA; ON:Characters; Resolved J1].
+- **Her parents are Light Cult members** [author, 2026-12-04]. See *The Winterbloom family* below.
+- **Raised to hide her eyes** [author, 2026-12-04]. When her parents saw she had **the same magical eyes as Arthur**, their treatment of her changed abruptly. They forbade her to use them, and taught her she was **"just another ordinary child"**, not to be like a brother who "let the idea of being special go to his head". That's why she grew up obedient, and why her gift went unnoticed.
 - **Training.** Sent to a temple to study **healing** once her magical affinity showed. Obedient; she spent her free time reading in the library [WA].
 - **Personality.** "A low-key, reserved gremlin": shy with strangers, mischievous and stubborn once comfortable [ON:Characters].
 - **Arc** [ON:Characters; ON:Plot]:
@@ -71,8 +73,28 @@ Born **864** (16). Female, 5'5", long blonde hair to the waist, porcelain skin. 
   - She scores well in the school tournament but loses to a more experienced student. ~~She's offered a candidacy for **Caster**~~. *(Seraphim titles aren't passed on, so this beat is being reconsidered [author, 2026-12-03].)* She dedicates herself to finding a cure for Red.
   - The **Light Cult abducts** her for her power. She resists by barricading herself in, and traps **Justice** in ice.
   - In the war arc she hunts the Four Pillars with Arthur, using **wind magic**.
-- **Arthur** ("Winterbloom") was a prodigy at the Guardian school before Green, and was later exiled. Through the 870s he **travelled the continent**: his ~874 letter's "beyond" means beyond Hydoros [ON:Characters; Resolved H8, J1]. He leaves the continent itself only **with Adav, after Sophie's rescue** [author plan; Resolved J1]. Later he's back: involved with the Light Cult issue, saving Rose from an assassination, and using **light magic** [ON:Plot]. Adav gave him a **signal scroll** for summoning help [Resolved H9].
 - **885**: heads to the **Isle of Darkness** with Gray and Shou [Resolved K4]. Her **magical eye** guides the crew past the **green gems of the Eternal Warzone** [author, 2026-12-02].
+
+### The Winterbloom family [author, 2026-12-04]
+
+**The parents** are devout **Light Cult members**. They're devoted enough that they **never see the cult's evil**.
+
+**Arthur Winterbloom**, Sophie's elder brother:
+1. **Born with one magical eye.** Sophie has two; Arthur has a single eye that can partly **perceive magic**. With almost no precedent for it, the church saw it as a **special gift from God**. Seeing magic fed his curiosity, and he became a **prodigy** at the Guardian school (before Green), tipped to become an important figure in the church.
+2. **His parents' hope.** They saw his gift as a way to raise their standing in the cult, and slowly **introduced him to its doctrine**.
+3. **Horror, kept quiet.** Arthur was horrified by its twisting of the faith. He resisted quietly but didn't openly reject it. He hoped to find someone in the church to turn to, and instead discovered that **many of the higher-ups were cult members** too.
+4. **Hiding in plain sight.** With his eye he **saw Faith manipulating people's mana**, and could **counter it in himself**, so he could *pretend* to be loyal. He may have tried to **change the cult from inside**.
+5. **The break.** An event **put lives at stake**. Arthur dropped the act and **saved the people**, ruining the cult's plans. *(What the event was is an open thread that could tie into another character's story, though not White's village, where the cult succeeded [author, 2026-12-05].)*
+6. **Exile (~874).** The cult wanted him silenced but couldn't kill him openly, so it **branded him a heretic** and **exiled** him, so he could quietly disappear while they **hunt** him. He **left the Guardian school** then, **around the time Green arrived**. He wrote to Sophie then, or even a little before, anticipating what was coming. That's the letter she received on her 10th birthday. Afterwards he travelled the continent [WA; Resolved J1; author, 2026-12-05].
+7. **Later.** He returns to fight the Light Cult. He saves Rose from an assassination, uses **light magic**, passes **Adav's signal scroll** to Izzy, and hunts the Four Pillars with Sophie in the war arc. After Sophie's rescue he **leaves the continent with Adav** [ON:Plot; Resolved H9, I3, J1].
+
+**What the parents believe.** They're shocked, but they **never blame the cult**. They decide Arthur rebelled because he thought himself **too special**. The cult also **blamed them** for raising him badly and letting "such fine talent go to waste". So when Sophie turned out to have the same eyes, they made her hide them.
+
+**Their fate (undecided)** [author, 2026-12-05]. One or both parents **may be redeemed**, depending on how the writing goes. Either way, **Sophie loses them**:
+- **Unredeemed**, they're lost to the cult.
+- **Redeemed**, they **confess**, are **imprisoned**, and help **flush the Light Cult out of Hydoros**.
+
+**Shared mana.** Green noticed that Sophie's mana resembles Arthur's. That's simply because they're siblings: same parents, similar mana.
 
 ---
 
